@@ -1,0 +1,84 @@
+{
+ "version": "0.3.0",
+ "shell": 1,
+ "notes": "First version with automatic updates",
+ "files": {
+  "index.html": {
+   "sha": "d18b63cc22e69e278082f7e00229b991f4dfdff43da86bfa99d9b331d925bb6e",
+   "src": [
+    "files/d18b63cc22e69e278082f7e00229b991f4dfdff43da86bfa99d9b331d925bb6e.gz"
+   ],
+   "enc": "gz"
+  },
+  "version.json": {
+   "sha": "293e6b176a226bf1f40025fc98f5c8d0cb7a914946398371da733205eb63f258",
+   "src": [
+    "files/293e6b176a226bf1f40025fc98f5c8d0cb7a914946398371da733205eb63f258"
+   ],
+   "enc": "raw"
+  },
+  "game.js": {
+   "sha": "a19346f5e1c7f0ddb8c033f92dc683cbf80ddb0db87852eb2cdf77edd50bba29",
+   "src": [
+    "files/a19346f5e1c7f0ddb8c033f92dc683cbf80ddb0db87852eb2cdf77edd50bba29.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/map.glb": {
+   "sha": "572d5373c5ee63969dc2c3dda692120f79e4694a2f9d3a086708a6ac861a6e10",
+   "src": [
+    "files/572d5373c5ee63969dc2c3dda692120f79e4694a2f9d3a086708a6ac861a6e10.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/height.bin": {
+   "sha": "7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68",
+   "src": [
+    "files/7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/trees.bin": {
+   "sha": "48366088f8500f7cab1f6c7c84562e0aa23d5096f2c2e8dda8e3b24a041ec4b7",
+   "src": [
+    "files/48366088f8500f7cab1f6c7c84562e0aa23d5096f2c2e8dda8e3b24a041ec4b7.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/glider.glb": {
+   "sha": "7328b3c1783a89d12122fb4aa3884ee4d29609e65becd43651076d106950de00",
+   "src": [
+    "files/7328b3c1783a89d12122fb4aa3884ee4d29609e65becd43651076d106950de00.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/airfield.jpg": {
+   "sha": "7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4",
+   "src": [
+    "files/7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4"
+   ],
+   "enc": "raw"
+  },
+  "assets/world.json": {
+   "sha": "cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35",
+   "src": [
+    "files/cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/ground.jpg": {
+   "sha": "b1f3e102a9732ae3dfb823f183b4b3c55812748cd383feb728211445a3fa4a14",
+   "src": [
+    "files/b1f3e102a9732ae3dfb823f183b4b3c55812748cd383feb728211445a3fa4a14"
+   ],
+   "enc": "raw"
+  },
+  "assets/rig.json": {
+   "sha": "cf5bb54e5ebab6d30859f713a02480ccd967aa082faa648ac7231445b8501fc0",
+   "src": [
+    "files/cf5bb54e5ebab6d30859f713a02480ccd967aa082faa648ac7231445b8501fc0.gz"
+   ],
+   "enc": "gz"
+  }
+ }
+}
