@@ -1,26 +1,26 @@
 {
- "version": "0.4.2",
+ "version": "0.5.0",
  "shell": 1,
- "notes": "New hands: fingers and thumb now hold the stick and levers the right way round. Legs and arms no longer go through the panel and levers.",
+ "notes": "New: replay mode. Watch your flight again with seven cameras, slow motion and a timeline. Open it from the pause menu, after landing or from the main menu.",
  "files": {
   "index.html": {
-   "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
+   "sha": "a83bbc6fddb46f5b59cfcbf1c7269a91e556bf53af6fd4b93177bd059cf22ae7",
    "src": [
-    "files/ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065.gz"
+    "files/a83bbc6fddb46f5b59cfcbf1c7269a91e556bf53af6fd4b93177bd059cf22ae7.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "3d46972bf5c2fa5eecce0575b8311e6f90a64e096908a0c47d972c97e8c2d861",
+   "sha": "1ca74bd4bc478f15fd14bea176074894a7a169d54acc3cde5594969d8fee8123",
    "src": [
-    "files/3d46972bf5c2fa5eecce0575b8311e6f90a64e096908a0c47d972c97e8c2d861"
+    "files/1ca74bd4bc478f15fd14bea176074894a7a169d54acc3cde5594969d8fee8123"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "d8a9087e134efbc795f3a1dd774b07beadf6d9ae24fcd2fb13510e57969a3b7f",
+   "sha": "bdaebd6383dd1f58f0b943e9ba30680bb03f9862e9e65c32e9a0cd0331067a37",
    "src": [
-    "files/d8a9087e134efbc795f3a1dd774b07beadf6d9ae24fcd2fb13510e57969a3b7f.gz"
+    "files/bdaebd6383dd1f58f0b943e9ba30680bb03f9862e9e65c32e9a0cd0331067a37.gz"
    ],
    "enc": "gz"
   },
