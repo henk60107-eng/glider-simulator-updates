@@ -1,7 +1,7 @@
 {
- "version": "0.3.5",
+ "version": "0.4.0",
  "shell": 1,
- "notes": "Bigger, sharper instruments. Hold Space to see them close up.\nThe cable release is a yellow knob you pull. Airbrake, flap and gear levers sit in real slots.",
+ "notes": "A real pilot flies with you: checked shirt, belts on.\nHis hands move the stick, airbrakes, flaps, gear and release. His feet push the pedals.",
  "files": {
   "index.html": {
    "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
@@ -11,16 +11,23 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "0330965b15fa899935ba6784bb0b8ad49df64589f6dbc1fce7ba78a007b8b536",
+   "sha": "9ccd6c17176229b2b611be1794e6874477ea965bc0e75fcb624e911e65b7f863",
    "src": [
-    "files/0330965b15fa899935ba6784bb0b8ad49df64589f6dbc1fce7ba78a007b8b536"
+    "files/9ccd6c17176229b2b611be1794e6874477ea965bc0e75fcb624e911e65b7f863"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "c0de759bf1bad67c6952219dafcee06b3cf184b23e856e6e5bf6df4d696e8360",
+   "sha": "b8eb289e1c48266b3d6aed22bf7440c5648b0dc69b9f91e9b18f7de3f29b3851",
    "src": [
-    "files/c0de759bf1bad67c6952219dafcee06b3cf184b23e856e6e5bf6df4d696e8360.gz"
+    "files/b8eb289e1c48266b3d6aed22bf7440c5648b0dc69b9f91e9b18f7de3f29b3851.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/pilot.glb": {
+   "sha": "05b1956003e53a134649bde652de42e7898a43a352d7ccc60910451f01048855",
+   "src": [
+    "files/05b1956003e53a134649bde652de42e7898a43a352d7ccc60910451f01048855.gz"
    ],
    "enc": "gz"
   },
