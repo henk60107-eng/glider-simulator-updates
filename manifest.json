@@ -1,7 +1,7 @@
 {
- "version": "0.4.0",
+ "version": "0.4.1",
  "shell": 1,
- "notes": "A real pilot flies with you: checked shirt, belts on.\nHis hands move the stick, airbrakes, flaps, gear and release. His feet push the pedals.",
+ "notes": "Winch launch: you now pull the stick back yourself to climb. The glider no longer swings left when landing. Removed a hidden tree on the runway.",
  "files": {
   "index.html": {
    "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
@@ -11,16 +11,16 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "9ccd6c17176229b2b611be1794e6874477ea965bc0e75fcb624e911e65b7f863",
+   "sha": "9d16d0c61ba3944934166285f3a75f6587db23feec865c7b1f50a5451bbbd913",
    "src": [
-    "files/9ccd6c17176229b2b611be1794e6874477ea965bc0e75fcb624e911e65b7f863"
+    "files/9d16d0c61ba3944934166285f3a75f6587db23feec865c7b1f50a5451bbbd913"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "b8eb289e1c48266b3d6aed22bf7440c5648b0dc69b9f91e9b18f7de3f29b3851",
+   "sha": "6addbbf65b9a05393136b01050d9bac9730744cb25056c652208819d4579339e",
    "src": [
-    "files/b8eb289e1c48266b3d6aed22bf7440c5648b0dc69b9f91e9b18f7de3f29b3851.gz"
+    "files/6addbbf65b9a05393136b01050d9bac9730744cb25056c652208819d4579339e.gz"
    ],
    "enc": "gz"
   },
@@ -46,9 +46,9 @@
    "enc": "gz"
   },
   "assets/trees.bin": {
-   "sha": "48366088f8500f7cab1f6c7c84562e0aa23d5096f2c2e8dda8e3b24a041ec4b7",
+   "sha": "c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1",
    "src": [
-    "files/48366088f8500f7cab1f6c7c84562e0aa23d5096f2c2e8dda8e3b24a041ec4b7.gz"
+    "files/c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1.gz"
    ],
    "enc": "gz"
   },
