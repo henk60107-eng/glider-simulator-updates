@@ -1,7 +1,7 @@
 {
- "version": "0.3.4",
+ "version": "0.3.5",
  "shell": 1,
- "notes": "The landing gear has real suspension: springs and dampers you can see and feel.\nGrass is a little bumpy now, fields more than the runway.",
+ "notes": "Bigger, sharper instruments. Hold Space to see them close up.\nThe cable release is a yellow knob you pull. Airbrake, flap and gear levers sit in real slots.",
  "files": {
   "index.html": {
    "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
@@ -11,16 +11,16 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "6c7b321593a4a9b3d407daffee0b5e1029d78002b8f8e19e57ef991bdd07800c",
+   "sha": "0330965b15fa899935ba6784bb0b8ad49df64589f6dbc1fce7ba78a007b8b536",
    "src": [
-    "files/6c7b321593a4a9b3d407daffee0b5e1029d78002b8f8e19e57ef991bdd07800c"
+    "files/0330965b15fa899935ba6784bb0b8ad49df64589f6dbc1fce7ba78a007b8b536"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "0d6e2e7153bd42f594d89ae1cce1e34d153395500cebdceebaad8038be12ec78",
+   "sha": "c0de759bf1bad67c6952219dafcee06b3cf184b23e856e6e5bf6df4d696e8360",
    "src": [
-    "files/0d6e2e7153bd42f594d89ae1cce1e34d153395500cebdceebaad8038be12ec78.gz"
+    "files/c0de759bf1bad67c6952219dafcee06b3cf184b23e856e6e5bf6df4d696e8360.gz"
    ],
    "enc": "gz"
   },
@@ -46,9 +46,9 @@
    "enc": "gz"
   },
   "assets/glider.glb": {
-   "sha": "8dc7c8d380a6aa6803aa11875d10dffae3bb5a899e99747c0f1fec02c59bfa3f",
+   "sha": "8b9d34a56bba92b411528d8128979ebbb65a4c9767b42ccd5d9d3ac822d69634",
    "src": [
-    "files/8dc7c8d380a6aa6803aa11875d10dffae3bb5a899e99747c0f1fec02c59bfa3f.gz"
+    "files/8b9d34a56bba92b411528d8128979ebbb65a4c9767b42ccd5d9d3ac822d69634.gz"
    ],
    "enc": "gz"
   },
@@ -74,9 +74,9 @@
    "enc": "raw"
   },
   "assets/rig.json": {
-   "sha": "0c78b0f302a12df81910b6b7aefc8d534acc82ada4e88c67238d11874e33a752",
+   "sha": "fb2dce2c1d6081f13c48429feeb21b3196d9ef059402b65505e7f8d938855394",
    "src": [
-    "files/0c78b0f302a12df81910b6b7aefc8d534acc82ada4e88c67238d11874e33a752.gz"
+    "files/fb2dce2c1d6081f13c48429feeb21b3196d9ef059402b65505e7f8d938855394.gz"
    ],
    "enc": "gz"
   }
