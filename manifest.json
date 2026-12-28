@@ -1,26 +1,26 @@
 {
- "version": "0.3.1",
+ "version": "0.3.2",
  "shell": 1,
- "notes": "Press F3 to see how smoothly the game runs (frames per second).",
+ "notes": "Auto rudder keeps your turns clean (switch it with Y or in Settings).\nThe tail fin and rudder are stronger, like on the real glider.",
  "files": {
   "index.html": {
-   "sha": "79b69dbdfdac13c3aa0e3204f55927445fb037b383ded01e083df17c75e8ca11",
+   "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
    "src": [
-    "files/79b69dbdfdac13c3aa0e3204f55927445fb037b383ded01e083df17c75e8ca11.gz"
+    "files/ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "de9328b622df7afb66ab146d8e37bac4acd54696d00879670eea2a5d6ef24744",
+   "sha": "6276491fe8dcb244e6ef6a9a1c9d9a0c5cbd361d4208a0e07bbe5840117795fe",
    "src": [
-    "files/de9328b622df7afb66ab146d8e37bac4acd54696d00879670eea2a5d6ef24744"
+    "files/6276491fe8dcb244e6ef6a9a1c9d9a0c5cbd361d4208a0e07bbe5840117795fe"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "ae1b7924789bded08eb983cb01f57d8921d2d3af4568949fad5f86411da967d5",
+   "sha": "506f3ea49f234d7e4a4c082f8b99e45788e6a482adae4b7df969392977597b7e",
    "src": [
-    "files/ae1b7924789bded08eb983cb01f57d8921d2d3af4568949fad5f86411da967d5.gz"
+    "files/506f3ea49f234d7e4a4c082f8b99e45788e6a482adae4b7df969392977597b7e.gz"
    ],
    "enc": "gz"
   },
