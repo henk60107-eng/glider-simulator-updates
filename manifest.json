@@ -1,7 +1,7 @@
 {
- "version": "0.4.1",
+ "version": "0.4.2",
  "shell": 1,
- "notes": "Winch launch: you now pull the stick back yourself to climb. The glider no longer swings left when landing. Removed a hidden tree on the runway.",
+ "notes": "New hands: fingers and thumb now hold the stick and levers the right way round. Legs and arms no longer go through the panel and levers.",
  "files": {
   "index.html": {
    "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
@@ -11,23 +11,23 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "9d16d0c61ba3944934166285f3a75f6587db23feec865c7b1f50a5451bbbd913",
+   "sha": "3d46972bf5c2fa5eecce0575b8311e6f90a64e096908a0c47d972c97e8c2d861",
    "src": [
-    "files/9d16d0c61ba3944934166285f3a75f6587db23feec865c7b1f50a5451bbbd913"
+    "files/3d46972bf5c2fa5eecce0575b8311e6f90a64e096908a0c47d972c97e8c2d861"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "6addbbf65b9a05393136b01050d9bac9730744cb25056c652208819d4579339e",
+   "sha": "d8a9087e134efbc795f3a1dd774b07beadf6d9ae24fcd2fb13510e57969a3b7f",
    "src": [
-    "files/6addbbf65b9a05393136b01050d9bac9730744cb25056c652208819d4579339e.gz"
+    "files/d8a9087e134efbc795f3a1dd774b07beadf6d9ae24fcd2fb13510e57969a3b7f.gz"
    ],
    "enc": "gz"
   },
   "assets/pilot.glb": {
-   "sha": "05b1956003e53a134649bde652de42e7898a43a352d7ccc60910451f01048855",
+   "sha": "cf52dd44f154631e2b9ef60298e881de57d8e0f05cd5eec3c57384616b3f811a",
    "src": [
-    "files/05b1956003e53a134649bde652de42e7898a43a352d7ccc60910451f01048855.gz"
+    "files/cf52dd44f154631e2b9ef60298e881de57d8e0f05cd5eec3c57384616b3f811a.gz"
    ],
    "enc": "gz"
   },
@@ -53,9 +53,9 @@
    "enc": "gz"
   },
   "assets/glider.glb": {
-   "sha": "8b9d34a56bba92b411528d8128979ebbb65a4c9767b42ccd5d9d3ac822d69634",
+   "sha": "4b1977a3316eb1f4b15fd60852e05f91617705351a804fd029bc60afa57447bd",
    "src": [
-    "files/8b9d34a56bba92b411528d8128979ebbb65a4c9767b42ccd5d9d3ac822d69634.gz"
+    "files/4b1977a3316eb1f4b15fd60852e05f91617705351a804fd029bc60afa57447bd.gz"
    ],
    "enc": "gz"
   },
@@ -81,9 +81,9 @@
    "enc": "raw"
   },
   "assets/rig.json": {
-   "sha": "fb2dce2c1d6081f13c48429feeb21b3196d9ef059402b65505e7f8d938855394",
+   "sha": "38bb2f78407a085b79ddf8f6763e88160a31d21f215a56c10823ee8d80c5c340",
    "src": [
-    "files/fb2dce2c1d6081f13c48429feeb21b3196d9ef059402b65505e7f8d938855394.gz"
+    "files/38bb2f78407a085b79ddf8f6763e88160a31d21f215a56c10823ee8d80c5c340.gz"
    ],
    "enc": "gz"
   }
