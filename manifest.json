@@ -1,7 +1,7 @@
 {
- "version": "0.3.2",
+ "version": "0.3.3",
  "shell": 1,
- "notes": "Auto rudder keeps your turns clean (switch it with Y or in Settings).\nThe tail fin and rudder are stronger, like on the real glider.",
+ "notes": "Repaired glider: wheel, belly, tail wheel, flaps and canopy.\nThe underside is white again instead of green.",
  "files": {
   "index.html": {
    "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
@@ -11,16 +11,16 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "6276491fe8dcb244e6ef6a9a1c9d9a0c5cbd361d4208a0e07bbe5840117795fe",
+   "sha": "d786375d1fee06f3f8d0d56610d5c1d2c56dbacf1fb840d07375d15081739726",
    "src": [
-    "files/6276491fe8dcb244e6ef6a9a1c9d9a0c5cbd361d4208a0e07bbe5840117795fe"
+    "files/d786375d1fee06f3f8d0d56610d5c1d2c56dbacf1fb840d07375d15081739726"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "506f3ea49f234d7e4a4c082f8b99e45788e6a482adae4b7df969392977597b7e",
+   "sha": "100f5d832882e7209d220a814d2ba8227bd4698de64bb5638256ceec7481f9b5",
    "src": [
-    "files/506f3ea49f234d7e4a4c082f8b99e45788e6a482adae4b7df969392977597b7e.gz"
+    "files/100f5d832882e7209d220a814d2ba8227bd4698de64bb5638256ceec7481f9b5.gz"
    ],
    "enc": "gz"
   },
@@ -46,9 +46,9 @@
    "enc": "gz"
   },
   "assets/glider.glb": {
-   "sha": "7328b3c1783a89d12122fb4aa3884ee4d29609e65becd43651076d106950de00",
+   "sha": "ad81e73849b06bfe0724f6439fbd98dabf1b6c590f0fdd840ae6a18d66465591",
    "src": [
-    "files/7328b3c1783a89d12122fb4aa3884ee4d29609e65becd43651076d106950de00.gz"
+    "files/ad81e73849b06bfe0724f6439fbd98dabf1b6c590f0fdd840ae6a18d66465591.gz"
    ],
    "enc": "gz"
   },
@@ -74,9 +74,9 @@
    "enc": "raw"
   },
   "assets/rig.json": {
-   "sha": "cf5bb54e5ebab6d30859f713a02480ccd967aa082faa648ac7231445b8501fc0",
+   "sha": "7f63131a3438d919bef1a4cc81f7471cc6335d3045525b050f0693f5f54f3f50",
    "src": [
-    "files/cf5bb54e5ebab6d30859f713a02480ccd967aa082faa648ac7231445b8501fc0.gz"
+    "files/7f63131a3438d919bef1a4cc81f7471cc6335d3045525b050f0693f5f54f3f50.gz"
    ],
    "enc": "gz"
   }
