@@ -1,26 +1,26 @@
 {
- "version": "0.3.0",
+ "version": "0.3.1",
  "shell": 1,
- "notes": "First version with automatic updates",
+ "notes": "Press F3 to see how smoothly the game runs (frames per second).",
  "files": {
   "index.html": {
-   "sha": "d18b63cc22e69e278082f7e00229b991f4dfdff43da86bfa99d9b331d925bb6e",
+   "sha": "79b69dbdfdac13c3aa0e3204f55927445fb037b383ded01e083df17c75e8ca11",
    "src": [
-    "files/d18b63cc22e69e278082f7e00229b991f4dfdff43da86bfa99d9b331d925bb6e.gz"
+    "files/79b69dbdfdac13c3aa0e3204f55927445fb037b383ded01e083df17c75e8ca11.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "293e6b176a226bf1f40025fc98f5c8d0cb7a914946398371da733205eb63f258",
+   "sha": "de9328b622df7afb66ab146d8e37bac4acd54696d00879670eea2a5d6ef24744",
    "src": [
-    "files/293e6b176a226bf1f40025fc98f5c8d0cb7a914946398371da733205eb63f258"
+    "files/de9328b622df7afb66ab146d8e37bac4acd54696d00879670eea2a5d6ef24744"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "a19346f5e1c7f0ddb8c033f92dc683cbf80ddb0db87852eb2cdf77edd50bba29",
+   "sha": "ae1b7924789bded08eb983cb01f57d8921d2d3af4568949fad5f86411da967d5",
    "src": [
-    "files/a19346f5e1c7f0ddb8c033f92dc683cbf80ddb0db87852eb2cdf77edd50bba29.gz"
+    "files/ae1b7924789bded08eb983cb01f57d8921d2d3af4568949fad5f86411da967d5.gz"
    ],
    "enc": "gz"
   },
