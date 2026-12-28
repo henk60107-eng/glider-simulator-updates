@@ -1,7 +1,7 @@
 {
- "version": "0.3.3",
+ "version": "0.3.4",
  "shell": 1,
- "notes": "Repaired glider: wheel, belly, tail wheel, flaps and canopy.\nThe underside is white again instead of green.",
+ "notes": "The landing gear has real suspension: springs and dampers you can see and feel.\nGrass is a little bumpy now, fields more than the runway.",
  "files": {
   "index.html": {
    "sha": "ab6a0579349e0db61eba615cf761a7bcab500bc42dd0fd7f9c501dc9e8ebf065",
@@ -11,16 +11,16 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "d786375d1fee06f3f8d0d56610d5c1d2c56dbacf1fb840d07375d15081739726",
+   "sha": "6c7b321593a4a9b3d407daffee0b5e1029d78002b8f8e19e57ef991bdd07800c",
    "src": [
-    "files/d786375d1fee06f3f8d0d56610d5c1d2c56dbacf1fb840d07375d15081739726"
+    "files/6c7b321593a4a9b3d407daffee0b5e1029d78002b8f8e19e57ef991bdd07800c"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "100f5d832882e7209d220a814d2ba8227bd4698de64bb5638256ceec7481f9b5",
+   "sha": "0d6e2e7153bd42f594d89ae1cce1e34d153395500cebdceebaad8038be12ec78",
    "src": [
-    "files/100f5d832882e7209d220a814d2ba8227bd4698de64bb5638256ceec7481f9b5.gz"
+    "files/0d6e2e7153bd42f594d89ae1cce1e34d153395500cebdceebaad8038be12ec78.gz"
    ],
    "enc": "gz"
   },
@@ -46,9 +46,9 @@
    "enc": "gz"
   },
   "assets/glider.glb": {
-   "sha": "ad81e73849b06bfe0724f6439fbd98dabf1b6c590f0fdd840ae6a18d66465591",
+   "sha": "8dc7c8d380a6aa6803aa11875d10dffae3bb5a899e99747c0f1fec02c59bfa3f",
    "src": [
-    "files/ad81e73849b06bfe0724f6439fbd98dabf1b6c590f0fdd840ae6a18d66465591.gz"
+    "files/8dc7c8d380a6aa6803aa11875d10dffae3bb5a899e99747c0f1fec02c59bfa3f.gz"
    ],
    "enc": "gz"
   },
@@ -74,9 +74,9 @@
    "enc": "raw"
   },
   "assets/rig.json": {
-   "sha": "7f63131a3438d919bef1a4cc81f7471cc6335d3045525b050f0693f5f54f3f50",
+   "sha": "0c78b0f302a12df81910b6b7aefc8d534acc82ada4e88c67238d11874e33a752",
    "src": [
-    "files/7f63131a3438d919bef1a4cc81f7471cc6335d3045525b050f0693f5f54f3f50.gz"
+    "files/0c78b0f302a12df81910b6b7aefc8d534acc82ada4e88c67238d11874e33a752.gz"
    ],
    "enc": "gz"
   }
