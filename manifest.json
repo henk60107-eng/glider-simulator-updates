@@ -1,26 +1,26 @@
 {
- "version": "0.5.0",
+ "version": "0.6.0",
  "shell": 1,
- "notes": "New: replay mode. Watch your flight again with seven cameras, slow motion and a timeline. Open it from the pause menu, after landing or from the main menu.",
+ "notes": "New glider: the ASK 13, a two-seat trainer. Choose it in the main menu. Press V to also look from the back seat. The canopy is now closed when you start in the air.",
  "files": {
   "index.html": {
-   "sha": "a83bbc6fddb46f5b59cfcbf1c7269a91e556bf53af6fd4b93177bd059cf22ae7",
+   "sha": "9bd0704484bc100726c034e33f7867ff2065c4841ec739ed15cfe0e5eaf3728f",
    "src": [
-    "files/a83bbc6fddb46f5b59cfcbf1c7269a91e556bf53af6fd4b93177bd059cf22ae7.gz"
+    "files/9bd0704484bc100726c034e33f7867ff2065c4841ec739ed15cfe0e5eaf3728f.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "1ca74bd4bc478f15fd14bea176074894a7a169d54acc3cde5594969d8fee8123",
+   "sha": "9f2a0f085af1d8d75c044cb7d0b9b45db4e975a2fa9354cfdf62731a791a0899",
    "src": [
-    "files/1ca74bd4bc478f15fd14bea176074894a7a169d54acc3cde5594969d8fee8123"
+    "files/9f2a0f085af1d8d75c044cb7d0b9b45db4e975a2fa9354cfdf62731a791a0899"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "bdaebd6383dd1f58f0b943e9ba30680bb03f9862e9e65c32e9a0cd0331067a37",
+   "sha": "c48823576981b401860f46b2051169ef03b2939b814931d4099af13000c87760",
    "src": [
-    "files/bdaebd6383dd1f58f0b943e9ba30680bb03f9862e9e65c32e9a0cd0331067a37.gz"
+    "files/c48823576981b401860f46b2051169ef03b2939b814931d4099af13000c87760.gz"
    ],
    "enc": "gz"
   },
@@ -45,6 +45,13 @@
    ],
    "enc": "gz"
   },
+  "assets/rig13.json": {
+   "sha": "aefa870cbf8afc1f49fd82686c97b3e97e66ce9e34a9b206d65dd85a02bc7930",
+   "src": [
+    "files/aefa870cbf8afc1f49fd82686c97b3e97e66ce9e34a9b206d65dd85a02bc7930.gz"
+   ],
+   "enc": "gz"
+  },
   "assets/trees.bin": {
    "sha": "c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1",
    "src": [
@@ -56,6 +63,13 @@
    "sha": "4b1977a3316eb1f4b15fd60852e05f91617705351a804fd029bc60afa57447bd",
    "src": [
     "files/4b1977a3316eb1f4b15fd60852e05f91617705351a804fd029bc60afa57447bd.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/glider13.glb": {
+   "sha": "7234b9831ebc1fe1cbc98c255471b6610cb87c91132e7be8caa71746d5ea2384",
+   "src": [
+    "files/7234b9831ebc1fe1cbc98c255471b6610cb87c91132e7be8caa71746d5ea2384.gz"
    ],
    "enc": "gz"
   },
