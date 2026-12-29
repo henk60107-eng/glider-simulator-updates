@@ -1,12 +1,12 @@
 {
- "version": "0.9.13",
+ "version": "0.9.14",
  "shell": 1,
- "notes": "New: a wingrunner, a windsock that follows the real wind, and the game goes on after you land",
+ "notes": "The yaw string is now easy to see and moves with the air: red wool that shows side slip",
  "files": {
   "game.js": {
-   "sha": "1d0c984a4149a265152b5fafb5b928f3fe6195f6dab9fe5027f4a12aa79fc7a3",
+   "sha": "7afeb5900b9a747ea4f11c19ab30f089ec78c785152b872f9415871d04b32ce6",
    "src": [
-    "files/1d0c984a4149a265152b5fafb5b928f3fe6195f6dab9fe5027f4a12aa79fc7a3.gz"
+    "files/7afeb5900b9a747ea4f11c19ab30f089ec78c785152b872f9415871d04b32ce6.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "e96fcc574ec579ccf622bcdf016e5a070baa77b2edf3d690b684fc1a0b850c23",
+   "sha": "cd88c9ce835e8d4ce9f0af78b6500a652f5376512a946694dc3b6942bdac54e2",
    "src": [
-    "files/e96fcc574ec579ccf622bcdf016e5a070baa77b2edf3d690b684fc1a0b850c23"
+    "files/cd88c9ce835e8d4ce9f0af78b6500a652f5376512a946694dc3b6942bdac54e2"
    ],
    "enc": "raw"
   },
