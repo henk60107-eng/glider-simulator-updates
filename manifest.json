@@ -1,12 +1,12 @@
 {
- "version": "0.9.35",
+ "version": "0.9.36",
  "shell": 1,
- "notes": "Use the cockpit with your mouse: every switch, knob, key and lever works in all aircraft. Tab or the mouse wheel button changes between flying and using the cockpit.",
+ "notes": "A paper map on the pilot's leg. Click it or press K: it unfolds and shows the airfield, villages, roads, woods, water and hills.",
  "files": {
   "game.js": {
-   "sha": "1900291930d691663832bc15abc05939ca6d6e21b2f6920bb44bf657554bf2a8",
+   "sha": "b06bf0de0124516bea547ab00b7f0daf5aa8a0eb3e3addf0987795b24e849ba4",
    "src": [
-    "files/1900291930d691663832bc15abc05939ca6d6e21b2f6920bb44bf657554bf2a8.gz"
+    "files/b06bf0de0124516bea547ab00b7f0daf5aa8a0eb3e3addf0987795b24e849ba4.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "21e7324a9073f0bfd69a483320d4623dcbdede884d071a92160412d62d9aab33",
+   "sha": "879d65368c4db3340bc7676d91dcc3ce8252c2260d6f2b838511631a61841539",
    "src": [
-    "files/21e7324a9073f0bfd69a483320d4623dcbdede884d071a92160412d62d9aab33"
+    "files/879d65368c4db3340bc7676d91dcc3ce8252c2260d6f2b838511631a61841539"
    ],
    "enc": "raw"
   },
@@ -37,6 +37,13 @@
     "files/01fd5babdee20f77250c57270cd9a31f330b45d2f3d66546491015abd388c4ab.gz"
    ],
    "enc": "gz"
+  },
+  "assets/chart.jpg": {
+   "sha": "ed596ff5a72be6596d155f66b945cd17b1366be14f6b8ab9797e72de1d7b4315",
+   "src": [
+    "files/ed596ff5a72be6596d155f66b945cd17b1366be14f6b8ab9797e72de1d7b4315"
+   ],
+   "enc": "raw"
   },
   "assets/detail.jpg": {
    "sha": "8d863ef6f9b0c51cf3b7cfc1217f53078fd0636b4446e40c2d6b6b2df3a5afb7",
