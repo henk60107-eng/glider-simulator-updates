@@ -1,12 +1,12 @@
 {
- "version": "0.9.10",
+ "version": "0.9.11",
  "shell": 1,
- "notes": "New winch: a detailed yellow and blue two-drum winch with cab, console, roller heads and a beacon that flashes during the launch",
+ "notes": "Fixed: the wingtip and winglet no longer sink into the ground after landing, the wheels have contact shadows, and the ASG 29 flap fairings move with the flaps",
  "files": {
   "game.js": {
-   "sha": "c22c3a4d40eb2ca02e8eb817d157777de27d7809a9629f8b5ebca1ac5c9c5b31",
+   "sha": "c869c72d4ae6a9b404e194963be47d2590132c6553019e13fff57e8dbfd9b7d3",
    "src": [
-    "files/c22c3a4d40eb2ca02e8eb817d157777de27d7809a9629f8b5ebca1ac5c9c5b31.gz"
+    "files/c869c72d4ae6a9b404e194963be47d2590132c6553019e13fff57e8dbfd9b7d3.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "f6a114c5d3435035ef485319e67a8832b11d5891ab8349c67ec81e2e89396996",
+   "sha": "9314f4993f47a6bfd1da14c931b5399102f444094e3a454ec2795cf660b256c1",
    "src": [
-    "files/f6a114c5d3435035ef485319e67a8832b11d5891ab8349c67ec81e2e89396996"
+    "files/9314f4993f47a6bfd1da14c931b5399102f444094e3a454ec2795cf660b256c1"
    ],
    "enc": "raw"
   },
@@ -53,9 +53,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "eb7599863c67fd2d452500b4855cf26b07c503bcf753c6b802bfcb2add882308",
+   "sha": "32a3689cc60529cd63876e03f8c4004e7f41a66249a5b6eb221eab5174308aa7",
    "src": [
-    "files/eb7599863c67fd2d452500b4855cf26b07c503bcf753c6b802bfcb2add882308.gz"
+    "files/32a3689cc60529cd63876e03f8c4004e7f41a66249a5b6eb221eab5174308aa7.gz"
    ],
    "enc": "gz"
   },
@@ -102,9 +102,9 @@
    "enc": "gz"
   },
   "assets/rig.json": {
-   "sha": "8eef5c7983ebe154aa15cfa0bd2fa1666e17be5e242647a6a7c3245fdb00dc0a",
+   "sha": "f01a3290779bd2d334c44a3341f10ab4b37dabf6f1a6a7e43c019c9c5ef58779",
    "src": [
-    "files/8eef5c7983ebe154aa15cfa0bd2fa1666e17be5e242647a6a7c3245fdb00dc0a.gz"
+    "files/f01a3290779bd2d334c44a3341f10ab4b37dabf6f1a6a7e43c019c9c5ef58779.gz"
    ],
    "enc": "gz"
   },
