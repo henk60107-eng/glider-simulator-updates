@@ -1,12 +1,12 @@
 {
- "version": "0.9.26",
+ "version": "0.9.27",
  "shell": 1,
- "notes": "Real 4K photo textures for land, roads, houses, trees, all aircraft, cockpits and crew. Smooth, sharper clouds without grain or stripes",
+ "notes": "Robin cockpit rebuilt after photos of the real DR400: stepped hood with warning lamps, new panel and engine instruments, open shelves, middle console, circuit breakers, compass, windscreen post and roof latch",
  "files": {
   "game.js": {
-   "sha": "ed0d517da8da2bc52d2e65e9290ddf2526ac997951751eb9b45197b7f4d0ef5e",
+   "sha": "b0686232bd3550c305b2bf6590557030530dae5b6b41b9e9cdfad75819e38dba",
    "src": [
-    "files/ed0d517da8da2bc52d2e65e9290ddf2526ac997951751eb9b45197b7f4d0ef5e.gz"
+    "files/b0686232bd3550c305b2bf6590557030530dae5b6b41b9e9cdfad75819e38dba.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "36bf08aec047bba2254966bf69fadb8b5ecaae67d18707d9dd7cd1474d48c390",
+   "sha": "c4fbb69c034913ca2d85d771f8621a06543589dd5a24daeffbd7767881a7360d",
    "src": [
-    "files/36bf08aec047bba2254966bf69fadb8b5ecaae67d18707d9dd7cd1474d48c390"
+    "files/c4fbb69c034913ca2d85d771f8621a06543589dd5a24daeffbd7767881a7360d"
    ],
    "enc": "raw"
   },
@@ -158,16 +158,16 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "1a7c6f7bc3f620f2ac964703dcb22f2d60c1f96a8fa29c2d48badcf3d0c66e7a",
+   "sha": "006ef0e8787e61a6e47930203b95e8e4c8e0664e088b349c4beead0fffa8d224",
    "src": [
-    "files/1a7c6f7bc3f620f2ac964703dcb22f2d60c1f96a8fa29c2d48badcf3d0c66e7a.gz"
+    "files/006ef0e8787e61a6e47930203b95e8e4c8e0664e088b349c4beead0fffa8d224.gz"
    ],
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "b1e9f68d1c8f25a8fb101b22ffcc052830162a398463cbba0facc633490a5a04",
+   "sha": "cc362fbde402f950ff52c9759ec51f0039eed459f97cd6d566640351520e2473",
    "src": [
-    "files/b1e9f68d1c8f25a8fb101b22ffcc052830162a398463cbba0facc633490a5a04.gz"
+    "files/cc362fbde402f950ff52c9759ec51f0039eed459f97cd6d566640351520e2473.gz"
    ],
    "enc": "gz"
   },
