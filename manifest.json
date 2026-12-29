@@ -1,26 +1,26 @@
 {
- "version": "0.9.12",
+ "version": "0.9.13",
  "shell": 1,
- "notes": "New: get out of the glider with U, walk around the airfield and get back in",
+ "notes": "New: a wingrunner, a windsock that follows the real wind, and the game goes on after you land",
  "files": {
   "game.js": {
-   "sha": "a1bd44ac0ac4336450fa6012f49cd531bd1983fc0f8a2252d2c8bb3202be4505",
+   "sha": "1d0c984a4149a265152b5fafb5b928f3fe6195f6dab9fe5027f4a12aa79fc7a3",
    "src": [
-    "files/a1bd44ac0ac4336450fa6012f49cd531bd1983fc0f8a2252d2c8bb3202be4505.gz"
+    "files/1d0c984a4149a265152b5fafb5b928f3fe6195f6dab9fe5027f4a12aa79fc7a3.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "dff9af8716ec24ab96ce2afda1c0fff2d265b8e664f8d033d6244b663f872eee",
+   "sha": "dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea",
    "src": [
-    "files/dff9af8716ec24ab96ce2afda1c0fff2d265b8e664f8d033d6244b663f872eee.gz"
+    "files/dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "f3dc87d39a8762749d9337d567fe40de17d5631d4134b17370e287fff93d00b9",
+   "sha": "e96fcc574ec579ccf622bcdf016e5a070baa77b2edf3d690b684fc1a0b850c23",
    "src": [
-    "files/f3dc87d39a8762749d9337d567fe40de17d5631d4134b17370e287fff93d00b9"
+    "files/e96fcc574ec579ccf622bcdf016e5a070baa77b2edf3d690b684fc1a0b850c23"
    ],
    "enc": "raw"
   },
