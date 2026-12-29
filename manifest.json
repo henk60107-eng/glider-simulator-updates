@@ -1,7 +1,7 @@
 {
- "version": "0.6.1",
+ "version": "0.7.0",
  "shell": 1,
- "notes": "The ASK 13 looks much better: new paint with a cream belly, fabric over ribs on the wings and tail, clear canopy glass and more detail on the wheel and rear seat.",
+ "notes": "ASK 13: an instructor in the back seat who moves with the controls, and a more accurate shape: canopy edge, wing root, tail and skid. Plus side windows, vents, trim tab and real aviation lettering.",
  "files": {
   "index.html": {
    "sha": "9bd0704484bc100726c034e33f7867ff2065c4841ec739ed15cfe0e5eaf3728f",
@@ -11,16 +11,16 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "9dea51ba5e9901abaa107445584a48ab2cfa0325fa3bfeec408251958da7e71c",
+   "sha": "47deec71c490e4aaed041316ff7c3377f40b937f6d7cf9e24010c3d2c76dbab3",
    "src": [
-    "files/9dea51ba5e9901abaa107445584a48ab2cfa0325fa3bfeec408251958da7e71c"
+    "files/47deec71c490e4aaed041316ff7c3377f40b937f6d7cf9e24010c3d2c76dbab3"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "de8822b454d6a9c7c7e6dde2bd114b8f66d97328a37e816c8eb12aae5ce52320",
+   "sha": "5eff5a8e6608e8d6bfe543e83b0b8067bc130f306df7010cd4cd0dedbb85c2df",
    "src": [
-    "files/de8822b454d6a9c7c7e6dde2bd114b8f66d97328a37e816c8eb12aae5ce52320.gz"
+    "files/5eff5a8e6608e8d6bfe543e83b0b8067bc130f306df7010cd4cd0dedbb85c2df.gz"
    ],
    "enc": "gz"
   },
@@ -46,9 +46,9 @@
    "enc": "gz"
   },
   "assets/rig13.json": {
-   "sha": "b59c2e1513b7c6a3d79140d8957fdc5a02b5a6017beb3a865748a9db015ee7a9",
+   "sha": "494546d9a4f52bec4d0139d7630d88f80cce99a8d74d34e927cae53c9fe253fe",
    "src": [
-    "files/b59c2e1513b7c6a3d79140d8957fdc5a02b5a6017beb3a865748a9db015ee7a9.gz"
+    "files/494546d9a4f52bec4d0139d7630d88f80cce99a8d74d34e927cae53c9fe253fe.gz"
    ],
    "enc": "gz"
   },
@@ -67,9 +67,9 @@
    "enc": "gz"
   },
   "assets/glider13.glb": {
-   "sha": "6cb4da14bbff7de5b6372f306bb1a4956c81450ab999a6cd79543a23086f5161",
+   "sha": "65abe9638f4ae887f1a963cd0408ffed09594e0e9350a2cf6489361cfd73b3c2",
    "src": [
-    "files/6cb4da14bbff7de5b6372f306bb1a4956c81450ab999a6cd79543a23086f5161.gz"
+    "files/65abe9638f4ae887f1a963cd0408ffed09594e0e9350a2cf6489361cfd73b3c2.gz"
    ],
    "enc": "gz"
   },
