@@ -1,12 +1,12 @@
 {
- "version": "0.9.19",
+ "version": "0.9.20",
  "shell": 1,
- "notes": "Robin: wing joined neatly to the body, clean nose and stripes, landing lights, better wheel covers, step and canopy",
+ "notes": "Rudder left and Rudder right can each have their own axis, for separate pedals",
  "files": {
   "game.js": {
-   "sha": "71392dfa637656cfae962abfcc25dcd3b55b629e804966b31d7c0cedd37f1e78",
+   "sha": "6da7a330ec153861e37b82694d058103a3e5144683e6cc15a880b8c17c166bac",
    "src": [
-    "files/71392dfa637656cfae962abfcc25dcd3b55b629e804966b31d7c0cedd37f1e78.gz"
+    "files/6da7a330ec153861e37b82694d058103a3e5144683e6cc15a880b8c17c166bac.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "a91af51a933a3047b9b4b356df167f5db08396bb1ba1226ad2f1d9ff86a6b64e",
+   "sha": "5a80ff50b28b3728531839c338fc740d7a545ae0e1aaa7fbafba7ae0e966effe",
    "src": [
-    "files/a91af51a933a3047b9b4b356df167f5db08396bb1ba1226ad2f1d9ff86a6b64e"
+    "files/5a80ff50b28b3728531839c338fc740d7a545ae0e1aaa7fbafba7ae0e966effe"
    ],
    "enc": "raw"
   },
