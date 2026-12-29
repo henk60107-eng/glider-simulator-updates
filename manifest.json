@@ -1,12 +1,12 @@
 {
- "version": "0.9.21",
+ "version": "0.9.22",
  "shell": 1,
- "notes": "Robin: cockpit opening like the real aircraft, with sliding hood, fixed smoked rear window, blue collar and white roof strip. New exhaust pipes and wheel covers",
+ "notes": "Robin no longer swings to the left when you accelerate: auto rudder keeps it straight on the ground, and the pull of the propeller is much lighter",
  "files": {
   "game.js": {
-   "sha": "032a57ddb04ef7695294ba34ffeca07e47c29233f04bedf913ded9bb0b79ffae",
+   "sha": "ecbbaadf4b173425641279ad7c603c3b6c4eae8077dec019ad85d68e762c2279",
    "src": [
-    "files/032a57ddb04ef7695294ba34ffeca07e47c29233f04bedf913ded9bb0b79ffae.gz"
+    "files/ecbbaadf4b173425641279ad7c603c3b6c4eae8077dec019ad85d68e762c2279.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "0b63597b25d0c734a956ed504b55204bf095afe3eaa474c226958569310ca1fd",
+   "sha": "691f0847d3c2167a9654e0d815a827b5723cf09dbe4f9500ffee125af551420e",
    "src": [
-    "files/0b63597b25d0c734a956ed504b55204bf095afe3eaa474c226958569310ca1fd"
+    "files/691f0847d3c2167a9654e0d815a827b5723cf09dbe4f9500ffee125af551420e"
    ],
    "enc": "raw"
   },
