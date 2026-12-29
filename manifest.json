@@ -1,12 +1,12 @@
 {
- "version": "0.9.3",
+ "version": "0.9.4",
  "shell": 1,
- "notes": "ASG 29: realistic paint with reflections of the fields, sealing tape, insects on the front edges, dust and mud, markings painted into the skin and used paint on the airbrakes",
+ "notes": "ASG 29: realistic cockpit with fine materials at true scale, soft shadows in the corners, glass over the instruments, a new panel, belts with real webbing and a tinted canopy",
  "files": {
   "game.js": {
-   "sha": "54fcbb53dd6422def98279bfb4fba270a3157a76332a6f708d5e0cd75f5b3b8b",
+   "sha": "450e2925a9becc208f70ad6d8d160da19f1d829f4e682ee49242176d461fed4e",
    "src": [
-    "files/54fcbb53dd6422def98279bfb4fba270a3157a76332a6f708d5e0cd75f5b3b8b.gz"
+    "files/450e2925a9becc208f70ad6d8d160da19f1d829f4e682ee49242176d461fed4e.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "b7ac1d05ade029511b806be391f030ec0b03da22b98e8841d2fd051c4aecd8b8",
+   "sha": "2d2fdffe59a8b8d1b40c36d8a14c7e5ff695bf41e8d9ae19ac9dfa4865d6bb30",
    "src": [
-    "files/b7ac1d05ade029511b806be391f030ec0b03da22b98e8841d2fd051c4aecd8b8"
+    "files/2d2fdffe59a8b8d1b40c36d8a14c7e5ff695bf41e8d9ae19ac9dfa4865d6bb30"
    ],
    "enc": "raw"
   },
@@ -39,9 +39,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "4b9b0b46909724aef1270efa04bd758256b4200d99ef350cd9104a7ab4cac0e3",
+   "sha": "76c242ce1702ec95b54c5a7fbe3fe5e01eb3705fb6a89eab2ece8b9bac00a34d",
    "src": [
-    "files/4b9b0b46909724aef1270efa04bd758256b4200d99ef350cd9104a7ab4cac0e3.gz"
+    "files/76c242ce1702ec95b54c5a7fbe3fe5e01eb3705fb6a89eab2ece8b9bac00a34d.gz"
    ],
    "enc": "gz"
   },
@@ -88,9 +88,9 @@
    "enc": "gz"
   },
   "assets/rig.json": {
-   "sha": "cda44dcf341149538db9cd6f35496843a88c1ac09bc8dd760a9ab5bec45278cd",
+   "sha": "c7b475d0c8538fdb61d5f60dfaad244878b82e0eb757a74d3bea5f0dbcf30b33",
    "src": [
-    "files/cda44dcf341149538db9cd6f35496843a88c1ac09bc8dd760a9ab5bec45278cd.gz"
+    "files/c7b475d0c8538fdb61d5f60dfaad244878b82e0eb757a74d3bea5f0dbcf30b33.gz"
    ],
    "enc": "gz"
   },
