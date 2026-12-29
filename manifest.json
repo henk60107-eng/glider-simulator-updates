@@ -1,26 +1,26 @@
 {
- "version": "0.9.11",
+ "version": "0.9.12",
  "shell": 1,
- "notes": "Fixed: the wingtip and winglet no longer sink into the ground after landing, the wheels have contact shadows, and the ASG 29 flap fairings move with the flaps",
+ "notes": "New: get out of the glider with U, walk around the airfield and get back in",
  "files": {
   "game.js": {
-   "sha": "c869c72d4ae6a9b404e194963be47d2590132c6553019e13fff57e8dbfd9b7d3",
+   "sha": "a1bd44ac0ac4336450fa6012f49cd531bd1983fc0f8a2252d2c8bb3202be4505",
    "src": [
-    "files/c869c72d4ae6a9b404e194963be47d2590132c6553019e13fff57e8dbfd9b7d3.gz"
+    "files/a1bd44ac0ac4336450fa6012f49cd531bd1983fc0f8a2252d2c8bb3202be4505.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea",
+   "sha": "dff9af8716ec24ab96ce2afda1c0fff2d265b8e664f8d033d6244b663f872eee",
    "src": [
-    "files/dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea.gz"
+    "files/dff9af8716ec24ab96ce2afda1c0fff2d265b8e664f8d033d6244b663f872eee.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "9314f4993f47a6bfd1da14c931b5399102f444094e3a454ec2795cf660b256c1",
+   "sha": "f3dc87d39a8762749d9337d567fe40de17d5631d4134b17370e287fff93d00b9",
    "src": [
-    "files/9314f4993f47a6bfd1da14c931b5399102f444094e3a454ec2795cf660b256c1"
+    "files/f3dc87d39a8762749d9337d567fe40de17d5631d4134b17370e287fff93d00b9"
    ],
    "enc": "raw"
   },
