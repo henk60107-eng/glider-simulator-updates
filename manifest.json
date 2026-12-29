@@ -1,8 +1,15 @@
 {
- "version": "0.9.1",
+ "version": "0.9.2",
  "shell": 1,
- "notes": "ASK 13 cockpit rebuilt to match the photos and videos: choose the light or the dark cockpit in the menu",
+ "notes": "ASG 29: real Schempp-Hirth airbrakes with orange and white blades, swinging arms and an opening in the wing. The airbrake key now also works while a controller is connected",
  "files": {
+  "game.js": {
+   "sha": "cfaf7d0bb3294f94ce288d8aa0deed4c46056221a87239d15de6a92d96e162ca",
+   "src": [
+    "files/cfaf7d0bb3294f94ce288d8aa0deed4c46056221a87239d15de6a92d96e162ca.gz"
+   ],
+   "enc": "gz"
+  },
   "index.html": {
    "sha": "dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea",
    "src": [
@@ -11,30 +18,16 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "8f1079ca1dfed77b013f1e878104aa3a25aeb49a5af39724b8e3eb17bab5bb93",
+   "sha": "8793ae30058c324511902893ada0868ac9ae36187f32e245da69e175ac286f5b",
    "src": [
-    "files/8f1079ca1dfed77b013f1e878104aa3a25aeb49a5af39724b8e3eb17bab5bb93"
+    "files/8793ae30058c324511902893ada0868ac9ae36187f32e245da69e175ac286f5b"
    ],
    "enc": "raw"
   },
-  "game.js": {
-   "sha": "723d68b507abf05b9a8ed1d12fe7b32f5ec1af08420c8e24cba456f279c6d241",
+  "assets/airfield.jpg": {
+   "sha": "7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4",
    "src": [
-    "files/723d68b507abf05b9a8ed1d12fe7b32f5ec1af08420c8e24cba456f279c6d241.gz"
-   ],
-   "enc": "gz"
-  },
-  "assets/pilot.glb": {
-   "sha": "cc3284c6779726d8686bc7c26ac6c04b7d286f0c7eb341c64c955d8800b4d6cd",
-   "src": [
-    "files/cc3284c6779726d8686bc7c26ac6c04b7d286f0c7eb341c64c955d8800b4d6cd.gz"
-   ],
-   "enc": "gz"
-  },
-  "assets/map.glb": {
-   "sha": "e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708",
-   "src": [
-    "files/e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708"
+    "files/7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4"
    ],
    "enc": "raw"
   },
@@ -45,31 +38,10 @@
    ],
    "enc": "raw"
   },
-  "assets/height.bin": {
-   "sha": "7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68",
-   "src": [
-    "files/7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68.gz"
-   ],
-   "enc": "gz"
-  },
-  "assets/rig13.json": {
-   "sha": "901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48",
-   "src": [
-    "files/901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48.gz"
-   ],
-   "enc": "gz"
-  },
-  "assets/trees.bin": {
-   "sha": "c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1",
-   "src": [
-    "files/c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1.gz"
-   ],
-   "enc": "gz"
-  },
   "assets/glider.glb": {
-   "sha": "824a7e523b09eefd01eec1e7e73b1ee089dfd6d8ab5b38e7b661393853e79fcf",
+   "sha": "42a20dfb05809a7f89b373e31af0b85cabb7104b53daa58f5687eeca98626037",
    "src": [
-    "files/824a7e523b09eefd01eec1e7e73b1ee089dfd6d8ab5b38e7b661393853e79fcf.gz"
+    "files/42a20dfb05809a7f89b373e31af0b85cabb7104b53daa58f5687eeca98626037.gz"
    ],
    "enc": "gz"
   },
@@ -77,20 +49,6 @@
    "sha": "423c12fc435b5a869c5c6903dbbd9dc9862986f9cd75e1b5f416ca7e00609b1b",
    "src": [
     "files/423c12fc435b5a869c5c6903dbbd9dc9862986f9cd75e1b5f416ca7e00609b1b.gz"
-   ],
-   "enc": "gz"
-  },
-  "assets/airfield.jpg": {
-   "sha": "7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4",
-   "src": [
-    "files/7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4"
-   ],
-   "enc": "raw"
-  },
-  "assets/world.json": {
-   "sha": "cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35",
-   "src": [
-    "files/cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35.gz"
    ],
    "enc": "gz"
   },
@@ -108,10 +66,38 @@
    ],
    "enc": "raw"
   },
-  "assets/rig.json": {
-   "sha": "38bb2f78407a085b79ddf8f6763e88160a31d21f215a56c10823ee8d80c5c340",
+  "assets/height.bin": {
+   "sha": "7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68",
    "src": [
-    "files/38bb2f78407a085b79ddf8f6763e88160a31d21f215a56c10823ee8d80c5c340.gz"
+    "files/7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/map.glb": {
+   "sha": "e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708",
+   "src": [
+    "files/e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708"
+   ],
+   "enc": "raw"
+  },
+  "assets/pilot.glb": {
+   "sha": "cc3284c6779726d8686bc7c26ac6c04b7d286f0c7eb341c64c955d8800b4d6cd",
+   "src": [
+    "files/cc3284c6779726d8686bc7c26ac6c04b7d286f0c7eb341c64c955d8800b4d6cd.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/rig.json": {
+   "sha": "cda44dcf341149538db9cd6f35496843a88c1ac09bc8dd760a9ab5bec45278cd",
+   "src": [
+    "files/cda44dcf341149538db9cd6f35496843a88c1ac09bc8dd760a9ab5bec45278cd.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/rig13.json": {
+   "sha": "901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48",
+   "src": [
+    "files/901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48.gz"
    ],
    "enc": "gz"
   },
@@ -119,6 +105,20 @@
    "sha": "8e88a95ab8fabe4cc804fba13a044f0d768155e3bcb690593b7fcaca9ad6ae50",
    "src": [
     "files/8e88a95ab8fabe4cc804fba13a044f0d768155e3bcb690593b7fcaca9ad6ae50.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/trees.bin": {
+   "sha": "c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1",
+   "src": [
+    "files/c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/world.json": {
+   "sha": "cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35",
+   "src": [
+    "files/cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35.gz"
    ],
    "enc": "gz"
   }
