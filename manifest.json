@@ -1,12 +1,12 @@
 {
- "version": "0.9.5",
+ "version": "0.9.6",
  "shell": 1,
- "notes": "New flight model checked against the makers' polars and stall speeds: real stalls and spins, adverse yaw, ground effect, turbulence on each wing, wings that bend, and limits for speed and load",
+ "notes": "Better flaps and trim: the seven real flap settings of the ASG 29, each with its own trim speed, softer changes, the trim speed on screen, and a new key (N) that trims for the speed you fly now",
  "files": {
   "game.js": {
-   "sha": "217082b88e2f393092470b83fef2b0ca06dc00ddc623f3522149134bec33226f",
+   "sha": "72ba2476b70fb29fb7f405ca49104a6f4394e20d1c6be3fa205513303c326ccd",
    "src": [
-    "files/217082b88e2f393092470b83fef2b0ca06dc00ddc623f3522149134bec33226f.gz"
+    "files/72ba2476b70fb29fb7f405ca49104a6f4394e20d1c6be3fa205513303c326ccd.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "a44cb9a5767878be3e831eda6dfe6e7bdcf56e669d241136d760f46449cec939",
+   "sha": "a0667807cc12d15cc45773c6b39dcf0a1cc174ba4ec9807540fbd8e23869d6e0",
    "src": [
-    "files/a44cb9a5767878be3e831eda6dfe6e7bdcf56e669d241136d760f46449cec939"
+    "files/a0667807cc12d15cc45773c6b39dcf0a1cc174ba4ec9807540fbd8e23869d6e0"
    ],
    "enc": "raw"
   },
@@ -88,9 +88,9 @@
    "enc": "gz"
   },
   "assets/rig.json": {
-   "sha": "c7b475d0c8538fdb61d5f60dfaad244878b82e0eb757a74d3bea5f0dbcf30b33",
+   "sha": "6ef226f42b961e2eeaf243d712163d8028f510c2b44f77603649a924f09e266e",
    "src": [
-    "files/c7b475d0c8538fdb61d5f60dfaad244878b82e0eb757a74d3bea5f0dbcf30b33.gz"
+    "files/6ef226f42b961e2eeaf243d712163d8028f510c2b44f77603649a924f09e266e.gz"
    ],
    "enc": "gz"
   },
