@@ -1,12 +1,12 @@
 {
- "version": "0.9.16",
+ "version": "0.9.17",
  "shell": 1,
- "notes": "Robin DR400: a much more detailed cockpit with living gauges and lamps, and it now flies and feels like a real motor plane",
+ "notes": "Robin DR400: you feel its weight in the controls and in your seat, the hand holds the stick properly, and the cockpit has more detail",
  "files": {
   "game.js": {
-   "sha": "64e78a94ac9da1bfdecc9fc4f819f912e9586a5a5d72bdab876a6cf792364a59",
+   "sha": "cef24804363acb4c74519f1e94018e28796e1bb04ac238253e26b9cfd7f2472d",
    "src": [
-    "files/64e78a94ac9da1bfdecc9fc4f819f912e9586a5a5d72bdab876a6cf792364a59.gz"
+    "files/cef24804363acb4c74519f1e94018e28796e1bb04ac238253e26b9cfd7f2472d.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "d541325f3e06d06be2e7216410590a23c31b50b53b274a50361e7d24c50024cc",
+   "sha": "accb786c037cf54506d2fdf355902b8e7c2461433ff635ed63b2f6a9d8025202",
    "src": [
-    "files/d541325f3e06d06be2e7216410590a23c31b50b53b274a50361e7d24c50024cc"
+    "files/accb786c037cf54506d2fdf355902b8e7c2461433ff635ed63b2f6a9d8025202"
    ],
    "enc": "raw"
   },
@@ -130,16 +130,16 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "705edeb2f511b2d8515894436848c30b037a286f8981850102de08842a6381cc",
+   "sha": "b34d4f71de5f63159086004de40720fd7e97051f744d379a0e3820e35b02b0f3",
    "src": [
-    "files/705edeb2f511b2d8515894436848c30b037a286f8981850102de08842a6381cc.gz"
+    "files/b34d4f71de5f63159086004de40720fd7e97051f744d379a0e3820e35b02b0f3.gz"
    ],
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "8bccfb756c411443723b6b5c4ab91f4397ca2df462a47b6ffb650ade55a076d3",
+   "sha": "09e67873584fc365bba76396b02d123abb842d86917140b16178a763f2b9dd87",
    "src": [
-    "files/8bccfb756c411443723b6b5c4ab91f4397ca2df462a47b6ffb650ade55a076d3.gz"
+    "files/09e67873584fc365bba76396b02d123abb842d86917140b16178a763f2b9dd87.gz"
    ],
    "enc": "gz"
   },
