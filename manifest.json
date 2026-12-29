@@ -1,26 +1,26 @@
 {
- "version": "0.9.27",
+ "version": "0.9.28",
  "shell": 1,
- "notes": "Robin cockpit rebuilt after photos of the real DR400: stepped hood with warning lamps, new panel and engine instruments, open shelves, middle console, circuit breakers, compass, windscreen post and roof latch",
+ "notes": "New main menu with a plane chooser in categories and photos of every aircraft, one settings screen with pages for graphics, sound, flight, mouse and controls, and a matching look for pause, results, replay and flight displays.",
  "files": {
   "game.js": {
-   "sha": "b0686232bd3550c305b2bf6590557030530dae5b6b41b9e9cdfad75819e38dba",
+   "sha": "7d684bca849012d09a71ca9e4194c730e5400cb1238080c0dda2e0ceea58d24e",
    "src": [
-    "files/b0686232bd3550c305b2bf6590557030530dae5b6b41b9e9cdfad75819e38dba.gz"
+    "files/7d684bca849012d09a71ca9e4194c730e5400cb1238080c0dda2e0ceea58d24e.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "d25043bff664ca542798b26105396b8921f053fdedf5b8db50ccea41ccd5e6ef",
+   "sha": "a6dc0b81fde786b04dffd11ffbf7083b1161139a51cc03224a14eeb060e15e8d",
    "src": [
-    "files/d25043bff664ca542798b26105396b8921f053fdedf5b8db50ccea41ccd5e6ef.gz"
+    "files/a6dc0b81fde786b04dffd11ffbf7083b1161139a51cc03224a14eeb060e15e8d.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "c4fbb69c034913ca2d85d771f8621a06543589dd5a24daeffbd7767881a7360d",
+   "sha": "e749935a6fb3d7ecf142de08e5b1f2890237b1df205658201c85b1db1849c61a",
    "src": [
-    "files/c4fbb69c034913ca2d85d771f8621a06543589dd5a24daeffbd7767881a7360d"
+    "files/e749935a6fb3d7ecf142de08e5b1f2890237b1df205658201c85b1db1849c61a"
    ],
    "enc": "raw"
   },
