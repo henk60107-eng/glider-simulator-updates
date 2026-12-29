@@ -1,12 +1,12 @@
 {
- "version": "0.9.23",
+ "version": "0.9.24",
  "shell": 1,
- "notes": "Real brakes: wheels grip, slide or lock, the nose dips, brakes get hot, marks in the grass and brake sounds. Left and right brake can have their own axis",
+ "notes": "A much more realistic map: real three-dimensional clouds with shadows, natural haze and light, every tree with its shadow, bigger villages with gardens, straw bales and cars on the roads",
  "files": {
   "game.js": {
-   "sha": "4375d9e2c6d54e52db27bfcbeeffca8196a4e966339b7e02c23eff87fb70aad9",
+   "sha": "db3d9528a638ba35605a1665de279ec34f01f2f12103d841e5ac60148e399b71",
    "src": [
-    "files/4375d9e2c6d54e52db27bfcbeeffca8196a4e966339b7e02c23eff87fb70aad9.gz"
+    "files/db3d9528a638ba35605a1665de279ec34f01f2f12103d841e5ac60148e399b71.gz"
    ],
    "enc": "gz"
   },
@@ -18,18 +18,25 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "da24ef7cf0f8984c1d5d4a5b5261427c88e0ba250df089624524e596921b9003",
+   "sha": "194ff5659229feea2b37899bcf9e88342902dc32b34499af168546402959fb0f",
    "src": [
-    "files/da24ef7cf0f8984c1d5d4a5b5261427c88e0ba250df089624524e596921b9003"
+    "files/194ff5659229feea2b37899bcf9e88342902dc32b34499af168546402959fb0f"
    ],
    "enc": "raw"
   },
   "assets/airfield.jpg": {
-   "sha": "8ffac737933ada2f6d263c04927185a88d616c468f7504c63d9ab941f6c93998",
+   "sha": "5b31d88ef40cea147578d5bf1282165058fad4fc7511f1e9bdbded5bfcc55590",
    "src": [
-    "files/8ffac737933ada2f6d263c04927185a88d616c468f7504c63d9ab941f6c93998"
+    "files/5b31d88ef40cea147578d5bf1282165058fad4fc7511f1e9bdbded5bfcc55590"
    ],
    "enc": "raw"
+  },
+  "assets/bales.bin": {
+   "sha": "01fd5babdee20f77250c57270cd9a31f330b45d2f3d66546491015abd388c4ab",
+   "src": [
+    "files/01fd5babdee20f77250c57270cd9a31f330b45d2f3d66546491015abd388c4ab.gz"
+   ],
+   "enc": "gz"
   },
   "assets/detail.jpg": {
    "sha": "8d863ef6f9b0c51cf3b7cfc1217f53078fd0636b4446e40c2d6b6b2df3a5afb7",
@@ -81,9 +88,9 @@
    "enc": "raw"
   },
   "assets/ground.jpg": {
-   "sha": "a08257589bc1dbd03ff06497346e7bfb37f81ceb3c071f0790357d6397e4ca90",
+   "sha": "4d7113d91594fed61f0559655a71a6d914f3fed618a156f9e0af23476dbd71a3",
    "src": [
-    "files/a08257589bc1dbd03ff06497346e7bfb37f81ceb3c071f0790357d6397e4ca90"
+    "files/4d7113d91594fed61f0559655a71a6d914f3fed618a156f9e0af23476dbd71a3"
    ],
    "enc": "raw"
   },
@@ -158,9 +165,9 @@
    "enc": "gz"
   },
   "assets/trees.bin": {
-   "sha": "c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1",
+   "sha": "07cd56568426014dcd32792acf9dca7a8a1658e2c5b1676933591f5df32c4742",
    "src": [
-    "files/c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1.gz"
+    "files/07cd56568426014dcd32792acf9dca7a8a1658e2c5b1676933591f5df32c4742.gz"
    ],
    "enc": "gz"
   },
@@ -179,9 +186,9 @@
    "enc": "gz"
   },
   "assets/world.json": {
-   "sha": "cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35",
+   "sha": "21738782964094bdf3766ec4c32a5a05e83ad27af9e8f3a8bf1b9777b341abe3",
    "src": [
-    "files/cfbc904df225b2b025a7b3acc370a5ce79a075ed7dc90b5062126799b8cd0a35.gz"
+    "files/21738782964094bdf3766ec4c32a5a05e83ad27af9e8f3a8bf1b9777b341abe3.gz"
    ],
    "enc": "gz"
   }
