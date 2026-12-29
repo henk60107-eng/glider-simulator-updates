@@ -1,12 +1,12 @@
 {
- "version": "0.9.4",
+ "version": "0.9.5",
  "shell": 1,
- "notes": "ASG 29: realistic cockpit with fine materials at true scale, soft shadows in the corners, glass over the instruments, a new panel, belts with real webbing and a tinted canopy",
+ "notes": "New flight model checked against the makers' polars and stall speeds: real stalls and spins, adverse yaw, ground effect, turbulence on each wing, wings that bend, and limits for speed and load",
  "files": {
   "game.js": {
-   "sha": "450e2925a9becc208f70ad6d8d160da19f1d829f4e682ee49242176d461fed4e",
+   "sha": "217082b88e2f393092470b83fef2b0ca06dc00ddc623f3522149134bec33226f",
    "src": [
-    "files/450e2925a9becc208f70ad6d8d160da19f1d829f4e682ee49242176d461fed4e.gz"
+    "files/217082b88e2f393092470b83fef2b0ca06dc00ddc623f3522149134bec33226f.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "2d2fdffe59a8b8d1b40c36d8a14c7e5ff695bf41e8d9ae19ac9dfa4865d6bb30",
+   "sha": "a44cb9a5767878be3e831eda6dfe6e7bdcf56e669d241136d760f46449cec939",
    "src": [
-    "files/2d2fdffe59a8b8d1b40c36d8a14c7e5ff695bf41e8d9ae19ac9dfa4865d6bb30"
+    "files/a44cb9a5767878be3e831eda6dfe6e7bdcf56e669d241136d760f46449cec939"
    ],
    "enc": "raw"
   },
