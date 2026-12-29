@@ -1,7 +1,7 @@
 {
- "version": "0.9.30",
+ "version": "0.9.31",
  "shell": 1,
- "notes": "New ASG 29 cockpit, rebuilt after photos of the real aircraft with photo textures: new panel and dials, leather, seat, levers, turning compass, moving trim knob and a second altimeter hand",
+ "notes": "ASG 29: all cockpit handles rebuilt after photos of the real glider - leather stick grip with buttons, airbrake, flap and gear handles, tow release, seat back crank and air vent",
  "files": {
   "game.js": {
    "sha": "27bb44066b483cb7fe496612502d1ab7ad6d69908bc3ee30cf48043096119398",
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "da242bcedca1f9eaa784fe76101177bf44a6eeeac7ed87bf8a76a1c19cd6af57",
+   "sha": "50f6db5cbf1455e3ec8b83db4147994bef95630e7f02d7493accc3806e398246",
    "src": [
-    "files/da242bcedca1f9eaa784fe76101177bf44a6eeeac7ed87bf8a76a1c19cd6af57"
+    "files/50f6db5cbf1455e3ec8b83db4147994bef95630e7f02d7493accc3806e398246"
    ],
    "enc": "raw"
   },
@@ -60,9 +60,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "aa5d02b6f129c1b57f0e69884ffad365e651e1b06dde148e9256802f13f3f93a",
+   "sha": "e1235977ab23b7c30909e00163bf436405f57b098673dc4274fb385ac95409a8",
    "src": [
-    "files/aa5d02b6f129c1b57f0e69884ffad365e651e1b06dde148e9256802f13f3f93a.gz"
+    "files/e1235977ab23b7c30909e00163bf436405f57b098673dc4274fb385ac95409a8.gz"
    ],
    "enc": "gz"
   },
@@ -130,9 +130,9 @@
    "enc": "gz"
   },
   "assets/rig.json": {
-   "sha": "7428fff8fda716e1fe1ae0491126e9dcdeb04634a9278913dd0d64fb953592df",
+   "sha": "960bd405f8eacf1169f8ff563d5aafb601788f3d5d3b5684ee956b9fc8ad3b1d",
    "src": [
-    "files/7428fff8fda716e1fe1ae0491126e9dcdeb04634a9278913dd0d64fb953592df.gz"
+    "files/960bd405f8eacf1169f8ff563d5aafb601788f3d5d3b5684ee956b9fc8ad3b1d.gz"
    ],
    "enc": "gz"
   },
