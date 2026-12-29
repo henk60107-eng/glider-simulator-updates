@@ -1,26 +1,26 @@
 {
- "version": "0.9.34",
+ "version": "0.9.35",
  "shell": 1,
- "notes": "ASG 29: closed instrument panel with a real hinge under the open hood, tight leather cover around the stick, and a cockpit that looks used",
+ "notes": "Use the cockpit with your mouse: every switch, knob, key and lever works in all aircraft. Tab or the mouse wheel button changes between flying and using the cockpit.",
  "files": {
   "game.js": {
-   "sha": "639e28a9f1030afffe9e1a6afe1815ed14946a6307a65b7ef79e22da2b1cfbbc",
+   "sha": "1900291930d691663832bc15abc05939ca6d6e21b2f6920bb44bf657554bf2a8",
    "src": [
-    "files/639e28a9f1030afffe9e1a6afe1815ed14946a6307a65b7ef79e22da2b1cfbbc.gz"
+    "files/1900291930d691663832bc15abc05939ca6d6e21b2f6920bb44bf657554bf2a8.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "7350b37ee1ea2090b274e59367d325e4b66e3672b2ba1460cd540bd2f97ee5ce",
+   "sha": "2b156a1bcfcf50b0f8e33e39604b0de3f771765d157b92d445d6f8c7fa645c13",
    "src": [
-    "files/7350b37ee1ea2090b274e59367d325e4b66e3672b2ba1460cd540bd2f97ee5ce.gz"
+    "files/2b156a1bcfcf50b0f8e33e39604b0de3f771765d157b92d445d6f8c7fa645c13.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "07b82323dbc7832dedd3981f9c468adc9b11197cc52f304b0a118a8ffcf97dd7",
+   "sha": "21e7324a9073f0bfd69a483320d4623dcbdede884d071a92160412d62d9aab33",
    "src": [
-    "files/07b82323dbc7832dedd3981f9c468adc9b11197cc52f304b0a118a8ffcf97dd7"
+    "files/21e7324a9073f0bfd69a483320d4623dcbdede884d071a92160412d62d9aab33"
    ],
    "enc": "raw"
   },
