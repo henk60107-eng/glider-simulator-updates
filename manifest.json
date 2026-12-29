@@ -1,12 +1,12 @@
 {
- "version": "0.9.7",
+ "version": "0.9.8",
  "shell": 1,
- "notes": "The menu now keeps looking for new versions. Includes the better flaps and trim: seven real flap settings, each with its own trim speed, and key N to trim for the speed you fly",
+ "notes": "ASG 29: new paint with a real polished shine, the brushed blue swoosh of D-2929, a nose air inlet, finer insects, mud and rain marks, a real tyre, textured gear doors and wing tips, and softer shadows",
  "files": {
   "game.js": {
-   "sha": "1628808c19d456fbdea897e48d8cc194d36541e75bb64ca9080ce716f8b9b9b4",
+   "sha": "299ae4aa32ffc6c36b74a7fef3d43cd4f60b8e59eb315ec098e2691cabfaee2b",
    "src": [
-    "files/1628808c19d456fbdea897e48d8cc194d36541e75bb64ca9080ce716f8b9b9b4.gz"
+    "files/299ae4aa32ffc6c36b74a7fef3d43cd4f60b8e59eb315ec098e2691cabfaee2b.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "e8d6fc50bf5e39e57b779b7442a5253633547883d5ad41f51fd2302b12b6fe75",
+   "sha": "cdcc9f442cefb0029cb573fcc5f82f20b725a361e011fd0d36683c81fe078714",
    "src": [
-    "files/e8d6fc50bf5e39e57b779b7442a5253633547883d5ad41f51fd2302b12b6fe75"
+    "files/cdcc9f442cefb0029cb573fcc5f82f20b725a361e011fd0d36683c81fe078714"
    ],
    "enc": "raw"
   },
@@ -39,9 +39,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "76c242ce1702ec95b54c5a7fbe3fe5e01eb3705fb6a89eab2ece8b9bac00a34d",
+   "sha": "eb7599863c67fd2d452500b4855cf26b07c503bcf753c6b802bfcb2add882308",
    "src": [
-    "files/76c242ce1702ec95b54c5a7fbe3fe5e01eb3705fb6a89eab2ece8b9bac00a34d.gz"
+    "files/eb7599863c67fd2d452500b4855cf26b07c503bcf753c6b802bfcb2add882308.gz"
    ],
    "enc": "gz"
   },
@@ -88,9 +88,9 @@
    "enc": "gz"
   },
   "assets/rig.json": {
-   "sha": "6ef226f42b961e2eeaf243d712163d8028f510c2b44f77603649a924f09e266e",
+   "sha": "8eef5c7983ebe154aa15cfa0bd2fa1666e17be5e242647a6a7c3245fdb00dc0a",
    "src": [
-    "files/6ef226f42b961e2eeaf243d712163d8028f510c2b44f77603649a924f09e266e.gz"
+    "files/8eef5c7983ebe154aa15cfa0bd2fa1666e17be5e242647a6a7c3245fdb00dc0a.gz"
    ],
    "enc": "gz"
   },
