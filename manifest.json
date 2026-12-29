@@ -1,12 +1,12 @@
 {
- "version": "0.9.24",
+ "version": "0.9.25",
  "shell": 1,
- "notes": "A much more realistic map: real three-dimensional clouds with shadows, natural haze and light, every tree with its shadow, bigger villages with gardens, straw bales and cars on the roads",
+ "notes": "Robin: real shock struts with gas and oil that you can see working, softer landings, the nose dips and rises, and the nose wheel locks straight in the air",
  "files": {
   "game.js": {
-   "sha": "db3d9528a638ba35605a1665de279ec34f01f2f12103d841e5ac60148e399b71",
+   "sha": "8d2ba896123115d3930b0642203b7fba79ee1c977220187f2bf2b2e1c79864ca",
    "src": [
-    "files/db3d9528a638ba35605a1665de279ec34f01f2f12103d841e5ac60148e399b71.gz"
+    "files/8d2ba896123115d3930b0642203b7fba79ee1c977220187f2bf2b2e1c79864ca.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "194ff5659229feea2b37899bcf9e88342902dc32b34499af168546402959fb0f",
+   "sha": "c32256151f53f4277de345cd902088718a6661989c6ec26841d2e0504f0201ad",
    "src": [
-    "files/194ff5659229feea2b37899bcf9e88342902dc32b34499af168546402959fb0f"
+    "files/c32256151f53f4277de345cd902088718a6661989c6ec26841d2e0504f0201ad"
    ],
    "enc": "raw"
   },
@@ -151,9 +151,9 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "09c4fa2712ae1334935b8210856c6f187580ec69677539717abe8bce559d4768",
+   "sha": "1a7c6f7bc3f620f2ac964703dcb22f2d60c1f96a8fa29c2d48badcf3d0c66e7a",
    "src": [
-    "files/09c4fa2712ae1334935b8210856c6f187580ec69677539717abe8bce559d4768.gz"
+    "files/1a7c6f7bc3f620f2ac964703dcb22f2d60c1f96a8fa29c2d48badcf3d0c66e7a.gz"
    ],
    "enc": "gz"
   },
