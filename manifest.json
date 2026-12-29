@@ -1,12 +1,12 @@
 {
- "version": "0.9.6",
+ "version": "0.9.7",
  "shell": 1,
- "notes": "Better flaps and trim: the seven real flap settings of the ASG 29, each with its own trim speed, softer changes, the trim speed on screen, and a new key (N) that trims for the speed you fly now",
+ "notes": "The menu now keeps looking for new versions. Includes the better flaps and trim: seven real flap settings, each with its own trim speed, and key N to trim for the speed you fly",
  "files": {
   "game.js": {
-   "sha": "72ba2476b70fb29fb7f405ca49104a6f4394e20d1c6be3fa205513303c326ccd",
+   "sha": "1628808c19d456fbdea897e48d8cc194d36541e75bb64ca9080ce716f8b9b9b4",
    "src": [
-    "files/72ba2476b70fb29fb7f405ca49104a6f4394e20d1c6be3fa205513303c326ccd.gz"
+    "files/1628808c19d456fbdea897e48d8cc194d36541e75bb64ca9080ce716f8b9b9b4.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "a0667807cc12d15cc45773c6b39dcf0a1cc174ba4ec9807540fbd8e23869d6e0",
+   "sha": "e8d6fc50bf5e39e57b779b7442a5253633547883d5ad41f51fd2302b12b6fe75",
    "src": [
-    "files/a0667807cc12d15cc45773c6b39dcf0a1cc174ba4ec9807540fbd8e23869d6e0"
+    "files/e8d6fc50bf5e39e57b779b7442a5253633547883d5ad41f51fd2302b12b6fe75"
    ],
    "enc": "raw"
   },
