@@ -1,26 +1,26 @@
 {
- "version": "0.9.17",
+ "version": "0.9.18",
  "shell": 1,
- "notes": "Robin DR400: you feel its weight in the controls and in your seat, the hand holds the stick properly, and the cockpit has more detail",
+ "notes": "Own axes: give any lever, wheel or pedal a job of your own. Controls menu fixed. Robin with real paint, fabric, dirt and wear and a detailed cabin floor. More natural light and colours",
  "files": {
   "game.js": {
-   "sha": "cef24804363acb4c74519f1e94018e28796e1bb04ac238253e26b9cfd7f2472d",
+   "sha": "71392dfa637656cfae962abfcc25dcd3b55b629e804966b31d7c0cedd37f1e78",
    "src": [
-    "files/cef24804363acb4c74519f1e94018e28796e1bb04ac238253e26b9cfd7f2472d.gz"
+    "files/71392dfa637656cfae962abfcc25dcd3b55b629e804966b31d7c0cedd37f1e78.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "e17c4a504ea30206f4eaee0307190c37d57a4d3e49bff65b28df313266021370",
+   "sha": "47f0cd036f43ea503e67d8c923727619b8d9bdc61a8175a55b7206a6bfc4bcc6",
    "src": [
-    "files/e17c4a504ea30206f4eaee0307190c37d57a4d3e49bff65b28df313266021370.gz"
+    "files/47f0cd036f43ea503e67d8c923727619b8d9bdc61a8175a55b7206a6bfc4bcc6.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "accb786c037cf54506d2fdf355902b8e7c2461433ff635ed63b2f6a9d8025202",
+   "sha": "edada1d2e5c6417d6833f19358b8ce2da39983a9210c06fd95b227cfd05f972d",
    "src": [
-    "files/accb786c037cf54506d2fdf355902b8e7c2461433ff635ed63b2f6a9d8025202"
+    "files/edada1d2e5c6417d6833f19358b8ce2da39983a9210c06fd95b227cfd05f972d"
    ],
    "enc": "raw"
   },
@@ -73,6 +73,13 @@
    ],
    "enc": "gz"
   },
+  "assets/grain.jpg": {
+   "sha": "fdf9a3b707c5d19e9ba3edf116e2e3ec10d942a58b0c836649460b6dc719a21d",
+   "src": [
+    "files/fdf9a3b707c5d19e9ba3edf116e2e3ec10d942a58b0c836649460b6dc719a21d"
+   ],
+   "enc": "raw"
+  },
   "assets/ground.jpg": {
    "sha": "a08257589bc1dbd03ff06497346e7bfb37f81ceb3c071f0790357d6397e4ca90",
    "src": [
@@ -91,6 +98,13 @@
    "sha": "e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708",
    "src": [
     "files/e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708"
+   ],
+   "enc": "raw"
+  },
+  "assets/paint.jpg": {
+   "sha": "923c317252d40d4440cccbf2db0b73d948938ff05c966a70d27f7a3626554e38",
+   "src": [
+    "files/923c317252d40d4440cccbf2db0b73d948938ff05c966a70d27f7a3626554e38"
    ],
    "enc": "raw"
   },
@@ -130,9 +144,9 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "b34d4f71de5f63159086004de40720fd7e97051f744d379a0e3820e35b02b0f3",
+   "sha": "3accb7ad6d216534b565fa4befb817093274cc587f6767424ee60fa601739abc",
    "src": [
-    "files/b34d4f71de5f63159086004de40720fd7e97051f744d379a0e3820e35b02b0f3.gz"
+    "files/3accb7ad6d216534b565fa4befb817093274cc587f6767424ee60fa601739abc.gz"
    ],
    "enc": "gz"
   },
