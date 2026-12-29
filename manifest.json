@@ -1,7 +1,7 @@
 {
- "version": "0.9.31",
+ "version": "0.9.32",
  "shell": 1,
- "notes": "ASG 29: all cockpit handles rebuilt after photos of the real glider - leather stick grip with buttons, airbrake, flap and gear handles, tow release, seat back crank and air vent",
+ "notes": "The game is now called Wave Simulator",
  "files": {
   "game.js": {
    "sha": "27bb44066b483cb7fe496612502d1ab7ad6d69908bc3ee30cf48043096119398",
@@ -11,16 +11,16 @@
    "enc": "gz"
   },
   "index.html": {
-   "sha": "a6dc0b81fde786b04dffd11ffbf7083b1161139a51cc03224a14eeb060e15e8d",
+   "sha": "7350b37ee1ea2090b274e59367d325e4b66e3672b2ba1460cd540bd2f97ee5ce",
    "src": [
-    "files/a6dc0b81fde786b04dffd11ffbf7083b1161139a51cc03224a14eeb060e15e8d.gz"
+    "files/7350b37ee1ea2090b274e59367d325e4b66e3672b2ba1460cd540bd2f97ee5ce.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "50f6db5cbf1455e3ec8b83db4147994bef95630e7f02d7493accc3806e398246",
+   "sha": "228286e92c08c25085360a60913ffc96faf1ee81854d3516d0dfbc8205c57f0d",
    "src": [
-    "files/50f6db5cbf1455e3ec8b83db4147994bef95630e7f02d7493accc3806e398246"
+    "files/228286e92c08c25085360a60913ffc96faf1ee81854d3516d0dfbc8205c57f0d"
    ],
    "enc": "raw"
   },
