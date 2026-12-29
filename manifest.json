@@ -1,26 +1,26 @@
 {
- "version": "0.8.0",
+ "version": "0.9.0",
  "shell": 1,
- "notes": "ASK 13 cockpit rebuilt from real flight videos, crew in shorts and vest, and new textures for the cockpits, trees, grass, soil and buildings",
+ "notes": "ASK 13 cockpit rebuilt to match the photos and videos: choose the light or the dark cockpit in the menu",
  "files": {
   "index.html": {
-   "sha": "9bd0704484bc100726c034e33f7867ff2065c4841ec739ed15cfe0e5eaf3728f",
+   "sha": "dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea",
    "src": [
-    "files/9bd0704484bc100726c034e33f7867ff2065c4841ec739ed15cfe0e5eaf3728f.gz"
+    "files/dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "1c65f85f97380c2789c356ad5b93c190c8150fa317ad1f12b8a9e43579abac81",
+   "sha": "d975817b27fe2aa3aa6275bb7059e4b45298ef98fb34a60112845b42726966cc",
    "src": [
-    "files/1c65f85f97380c2789c356ad5b93c190c8150fa317ad1f12b8a9e43579abac81"
+    "files/d975817b27fe2aa3aa6275bb7059e4b45298ef98fb34a60112845b42726966cc"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "8ea65e3dbeeac9094759d76cae78efeb28802bbf81d2b80212240c012f2a1764",
+   "sha": "723d68b507abf05b9a8ed1d12fe7b32f5ec1af08420c8e24cba456f279c6d241",
    "src": [
-    "files/8ea65e3dbeeac9094759d76cae78efeb28802bbf81d2b80212240c012f2a1764.gz"
+    "files/723d68b507abf05b9a8ed1d12fe7b32f5ec1af08420c8e24cba456f279c6d241.gz"
    ],
    "enc": "gz"
   },
@@ -53,9 +53,9 @@
    "enc": "gz"
   },
   "assets/rig13.json": {
-   "sha": "f89bd4a013a8a76e1f62905d92b6770a22e5f5cd6578b54a0cc764eba9e84fde",
+   "sha": "901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48",
    "src": [
-    "files/f89bd4a013a8a76e1f62905d92b6770a22e5f5cd6578b54a0cc764eba9e84fde.gz"
+    "files/901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48.gz"
    ],
    "enc": "gz"
   },
@@ -74,9 +74,9 @@
    "enc": "gz"
   },
   "assets/glider13.glb": {
-   "sha": "993c0d5bf354c0a1d6c6a2e52b15014246082163a30d2576a2e4a0e5fc329177",
+   "sha": "bcadde347cce0b26d439771cb54c64178768ad6587935c02b577b448e0eb7ac9",
    "src": [
-    "files/993c0d5bf354c0a1d6c6a2e52b15014246082163a30d2576a2e4a0e5fc329177.gz"
+    "files/bcadde347cce0b26d439771cb54c64178768ad6587935c02b577b448e0eb7ac9.gz"
    ],
    "enc": "gz"
   },
@@ -94,6 +94,13 @@
    ],
    "enc": "gz"
   },
+  "assets/glider13v.glb": {
+   "sha": "620ad4498ef6af9902c1dcfbd3e567c5352222c028164e387aa0e677897c63a7",
+   "src": [
+    "files/620ad4498ef6af9902c1dcfbd3e567c5352222c028164e387aa0e677897c63a7.gz"
+   ],
+   "enc": "gz"
+  },
   "assets/ground.jpg": {
    "sha": "b1f3e102a9732ae3dfb823f183b4b3c55812748cd383feb728211445a3fa4a14",
    "src": [
@@ -105,6 +112,13 @@
    "sha": "38bb2f78407a085b79ddf8f6763e88160a31d21f215a56c10823ee8d80c5c340",
    "src": [
     "files/38bb2f78407a085b79ddf8f6763e88160a31d21f215a56c10823ee8d80c5c340.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/rig13v.json": {
+   "sha": "8e88a95ab8fabe4cc804fba13a044f0d768155e3bcb690593b7fcaca9ad6ae50",
+   "src": [
+    "files/8e88a95ab8fabe4cc804fba13a044f0d768155e3bcb690593b7fcaca9ad6ae50.gz"
    ],
    "enc": "gz"
   }
