@@ -1,7 +1,7 @@
 {
- "version": "0.9.36",
+ "version": "0.9.37",
  "shell": 1,
- "notes": "A paper map on the pilot's leg. Click it or press K: it unfolds and shows the airfield, villages, roads, woods, water and hills.",
+ "notes": "Fixed cockpit parts that stuck out through the body of the ASG 29 and both ASK 13s.",
  "files": {
   "game.js": {
    "sha": "b06bf0de0124516bea547ab00b7f0daf5aa8a0eb3e3addf0987795b24e849ba4",
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "879d65368c4db3340bc7676d91dcc3ce8252c2260d6f2b838511631a61841539",
+   "sha": "e9e57dfbaaaea69cf5db6c0330d056969216382f7761ff6da0d28ac1973d1d07",
    "src": [
-    "files/879d65368c4db3340bc7676d91dcc3ce8252c2260d6f2b838511631a61841539"
+    "files/e9e57dfbaaaea69cf5db6c0330d056969216382f7761ff6da0d28ac1973d1d07"
    ],
    "enc": "raw"
   },
@@ -67,23 +67,23 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "8423cc83dabce85910c0bfddee5afaf13fae13ea36fd0723b930928759e4a385",
+   "sha": "fab30f4205482bdc242e10b5eb7754fbfa3c395660c251a640b0f55a9f10628e",
    "src": [
-    "files/8423cc83dabce85910c0bfddee5afaf13fae13ea36fd0723b930928759e4a385.gz"
+    "files/fab30f4205482bdc242e10b5eb7754fbfa3c395660c251a640b0f55a9f10628e.gz"
    ],
    "enc": "gz"
   },
   "assets/glider13.glb": {
-   "sha": "423c12fc435b5a869c5c6903dbbd9dc9862986f9cd75e1b5f416ca7e00609b1b",
+   "sha": "921b435d47cd1e33898616355a9a859bbf716a2e30be1035d82b027fa1f76573",
    "src": [
-    "files/423c12fc435b5a869c5c6903dbbd9dc9862986f9cd75e1b5f416ca7e00609b1b.gz"
+    "files/921b435d47cd1e33898616355a9a859bbf716a2e30be1035d82b027fa1f76573.gz"
    ],
    "enc": "gz"
   },
   "assets/glider13v.glb": {
-   "sha": "620ad4498ef6af9902c1dcfbd3e567c5352222c028164e387aa0e677897c63a7",
+   "sha": "e4543c4351a10e705c7435666e3c55a9477ebe10d5b7eb8bf2928437ddd564c0",
    "src": [
-    "files/620ad4498ef6af9902c1dcfbd3e567c5352222c028164e387aa0e677897c63a7.gz"
+    "files/e4543c4351a10e705c7435666e3c55a9477ebe10d5b7eb8bf2928437ddd564c0.gz"
    ],
    "enc": "gz"
   },
@@ -144,16 +144,16 @@
    "enc": "gz"
   },
   "assets/rig13.json": {
-   "sha": "901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48",
+   "sha": "71ecaced33e893e9697c6b105b5dad44c0fde2c8767cc2924b96bae2caf7f045",
    "src": [
-    "files/901a4608c4279ae740bd3c9229eccc57109fca6d7ef2d6845aa24504587a7f48.gz"
+    "files/71ecaced33e893e9697c6b105b5dad44c0fde2c8767cc2924b96bae2caf7f045.gz"
    ],
    "enc": "gz"
   },
   "assets/rig13v.json": {
-   "sha": "8e88a95ab8fabe4cc804fba13a044f0d768155e3bcb690593b7fcaca9ad6ae50",
+   "sha": "1254b9926ee04493b0a9a446951c35b9433a251a260f2ca0f77a181106590793",
    "src": [
-    "files/8e88a95ab8fabe4cc804fba13a044f0d768155e3bcb690593b7fcaca9ad6ae50.gz"
+    "files/1254b9926ee04493b0a9a446951c35b9433a251a260f2ca0f77a181106590793.gz"
    ],
    "enc": "gz"
   },
