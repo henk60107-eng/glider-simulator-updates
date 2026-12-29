@@ -1,12 +1,12 @@
 {
- "version": "0.9.8",
+ "version": "0.9.9",
  "shell": 1,
- "notes": "ASG 29: new paint with a real polished shine, the brushed blue swoosh of D-2929, a nose air inlet, finer insects, mud and rain marks, a real tyre, textured gear doors and wing tips, and softer shadows",
+ "notes": "More realistic ground: crop rows, straw, ploughed soil and tractor tracks in the fields, sharper roads with markings, village gardens, natural airfield grass and concrete slabs",
  "files": {
   "game.js": {
-   "sha": "299ae4aa32ffc6c36b74a7fef3d43cd4f60b8e59eb315ec098e2691cabfaee2b",
+   "sha": "5c47a27d91fee4b46423afec53993acb5ccda417c7ae82f16b651e7bade24c01",
    "src": [
-    "files/299ae4aa32ffc6c36b74a7fef3d43cd4f60b8e59eb315ec098e2691cabfaee2b.gz"
+    "files/5c47a27d91fee4b46423afec53993acb5ccda417c7ae82f16b651e7bade24c01.gz"
    ],
    "enc": "gz"
   },
@@ -18,23 +18,37 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "cdcc9f442cefb0029cb573fcc5f82f20b725a361e011fd0d36683c81fe078714",
+   "sha": "406b526990d0b7fb053d68c872749da42fd95b89850b4959cd6caa4dbf2c9bc9",
    "src": [
-    "files/cdcc9f442cefb0029cb573fcc5f82f20b725a361e011fd0d36683c81fe078714"
+    "files/406b526990d0b7fb053d68c872749da42fd95b89850b4959cd6caa4dbf2c9bc9"
    ],
    "enc": "raw"
   },
   "assets/airfield.jpg": {
-   "sha": "7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4",
+   "sha": "8ffac737933ada2f6d263c04927185a88d616c468f7504c63d9ab941f6c93998",
    "src": [
-    "files/7a0658af34f7dac3ff4d7524518aceecb30d81be31d9b54b8d91630f524d4ae4"
+    "files/8ffac737933ada2f6d263c04927185a88d616c468f7504c63d9ab941f6c93998"
    ],
    "enc": "raw"
   },
   "assets/detail.jpg": {
-   "sha": "571390b3dd7edb81b74945ac74e413726c4b5b53720625ceb8d5cc9bf89e16d7",
+   "sha": "8d863ef6f9b0c51cf3b7cfc1217f53078fd0636b4446e40c2d6b6b2df3a5afb7",
    "src": [
-    "files/571390b3dd7edb81b74945ac74e413726c4b5b53720625ceb8d5cc9bf89e16d7"
+    "files/8d863ef6f9b0c51cf3b7cfc1217f53078fd0636b4446e40c2d6b6b2df3a5afb7"
+   ],
+   "enc": "raw"
+  },
+  "assets/detail2.jpg": {
+   "sha": "bf234f25f2374f4f006e011c77c570330825ca1cbe419d141f6ae2f6f774e0c8",
+   "src": [
+    "files/bf234f25f2374f4f006e011c77c570330825ca1cbe419d141f6ae2f6f774e0c8"
+   ],
+   "enc": "raw"
+  },
+  "assets/fields.png": {
+   "sha": "87ea6359f43db7c8305a33e6a12e6b898613aff9a32a46b15a837c1540bb91b0",
+   "src": [
+    "files/87ea6359f43db7c8305a33e6a12e6b898613aff9a32a46b15a837c1540bb91b0"
    ],
    "enc": "raw"
   },
@@ -60,9 +74,9 @@
    "enc": "gz"
   },
   "assets/ground.jpg": {
-   "sha": "b1f3e102a9732ae3dfb823f183b4b3c55812748cd383feb728211445a3fa4a14",
+   "sha": "a08257589bc1dbd03ff06497346e7bfb37f81ceb3c071f0790357d6397e4ca90",
    "src": [
-    "files/b1f3e102a9732ae3dfb823f183b4b3c55812748cd383feb728211445a3fa4a14"
+    "files/a08257589bc1dbd03ff06497346e7bfb37f81ceb3c071f0790357d6397e4ca90"
    ],
    "enc": "raw"
   },
@@ -108,10 +122,24 @@
    ],
    "enc": "gz"
   },
+  "assets/roads.json": {
+   "sha": "c3633cb591a6c866615416952acf3e17df5a28be2ef06358f7635457084eb421",
+   "src": [
+    "files/c3633cb591a6c866615416952acf3e17df5a28be2ef06358f7635457084eb421.gz"
+   ],
+   "enc": "gz"
+  },
   "assets/trees.bin": {
    "sha": "c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1",
    "src": [
     "files/c79c8a389a4ceb99686c7b9d32b12ec30374d48f0e1e5f398f3f278f177aa7c1.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/warp.bin": {
+   "sha": "5906e9b0d51c67a7c7de7b79a27868b6a09ca40408e830646d67096c74dc5c60",
+   "src": [
+    "files/5906e9b0d51c67a7c7de7b79a27868b6a09ca40408e830646d67096c74dc5c60.gz"
    ],
    "enc": "gz"
   },
