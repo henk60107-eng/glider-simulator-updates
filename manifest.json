@@ -1,12 +1,12 @@
 {
- "version": "0.9.32",
+ "version": "0.9.33",
  "shell": 1,
- "notes": "The game is now called Wave Simulator",
+ "notes": "ASG 29: the leather cover around the stick now moves with the stick",
  "files": {
   "game.js": {
-   "sha": "27bb44066b483cb7fe496612502d1ab7ad6d69908bc3ee30cf48043096119398",
+   "sha": "74aecb8cddf988a6918e28ed619f45a37ea73c5c4c51baeabfbd71a9c3ccdd17",
    "src": [
-    "files/27bb44066b483cb7fe496612502d1ab7ad6d69908bc3ee30cf48043096119398.gz"
+    "files/74aecb8cddf988a6918e28ed619f45a37ea73c5c4c51baeabfbd71a9c3ccdd17.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "228286e92c08c25085360a60913ffc96faf1ee81854d3516d0dfbc8205c57f0d",
+   "sha": "1ce45ec7d40538e968d43c0ff2f8bcfcf9cc897f1c8f239677b9f6f32d5abb67",
    "src": [
-    "files/228286e92c08c25085360a60913ffc96faf1ee81854d3516d0dfbc8205c57f0d"
+    "files/1ce45ec7d40538e968d43c0ff2f8bcfcf9cc897f1c8f239677b9f6f32d5abb67"
    ],
    "enc": "raw"
   },
@@ -60,9 +60,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "e1235977ab23b7c30909e00163bf436405f57b098673dc4274fb385ac95409a8",
+   "sha": "d99d369a9f91796e7921643dde42f740f10f764ad787094a6ddc4aa6226b2178",
    "src": [
-    "files/e1235977ab23b7c30909e00163bf436405f57b098673dc4274fb385ac95409a8.gz"
+    "files/d99d369a9f91796e7921643dde42f740f10f764ad787094a6ddc4aa6226b2178.gz"
    ],
    "enc": "gz"
   },
