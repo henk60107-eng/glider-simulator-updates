@@ -1,26 +1,26 @@
 {
- "version": "0.9.22",
+ "version": "0.9.23",
  "shell": 1,
- "notes": "Robin no longer swings to the left when you accelerate: auto rudder keeps it straight on the ground, and the pull of the propeller is much lighter",
+ "notes": "Real brakes: wheels grip, slide or lock, the nose dips, brakes get hot, marks in the grass and brake sounds. Left and right brake can have their own axis",
  "files": {
   "game.js": {
-   "sha": "ecbbaadf4b173425641279ad7c603c3b6c4eae8077dec019ad85d68e762c2279",
+   "sha": "4375d9e2c6d54e52db27bfcbeeffca8196a4e966339b7e02c23eff87fb70aad9",
    "src": [
-    "files/ecbbaadf4b173425641279ad7c603c3b6c4eae8077dec019ad85d68e762c2279.gz"
+    "files/4375d9e2c6d54e52db27bfcbeeffca8196a4e966339b7e02c23eff87fb70aad9.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "47f0cd036f43ea503e67d8c923727619b8d9bdc61a8175a55b7206a6bfc4bcc6",
+   "sha": "d25043bff664ca542798b26105396b8921f053fdedf5b8db50ccea41ccd5e6ef",
    "src": [
-    "files/47f0cd036f43ea503e67d8c923727619b8d9bdc61a8175a55b7206a6bfc4bcc6.gz"
+    "files/d25043bff664ca542798b26105396b8921f053fdedf5b8db50ccea41ccd5e6ef.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "691f0847d3c2167a9654e0d815a827b5723cf09dbe4f9500ffee125af551420e",
+   "sha": "da24ef7cf0f8984c1d5d4a5b5261427c88e0ba250df089624524e596921b9003",
    "src": [
-    "files/691f0847d3c2167a9654e0d815a827b5723cf09dbe4f9500ffee125af551420e"
+    "files/da24ef7cf0f8984c1d5d4a5b5261427c88e0ba250df089624524e596921b9003"
    ],
    "enc": "raw"
   },
@@ -151,9 +151,9 @@
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "9a91065b6bfe86d78c000be1cb47888f1e954c6e8ddd2a7f92126a40855aa07b",
+   "sha": "b1e9f68d1c8f25a8fb101b22ffcc052830162a398463cbba0facc633490a5a04",
    "src": [
-    "files/9a91065b6bfe86d78c000be1cb47888f1e954c6e8ddd2a7f92126a40855aa07b.gz"
+    "files/b1e9f68d1c8f25a8fb101b22ffcc052830162a398463cbba0facc633490a5a04.gz"
    ],
    "enc": "gz"
   },
