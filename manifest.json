@@ -1,12 +1,12 @@
 {
- "version": "0.9.29",
+ "version": "0.9.30",
  "shell": 1,
- "notes": "Robin DR400: outside corrected after photos of the real aircraft: body, fin, tailplane, engine cover, windscreen, nose wheel further forward, wheel covers, silencer, tow hook, aerial, tow mirror, landing lights, registration",
+ "notes": "New ASG 29 cockpit, rebuilt after photos of the real aircraft with photo textures: new panel and dials, leather, seat, levers, turning compass, moving trim knob and a second altimeter hand",
  "files": {
   "game.js": {
-   "sha": "02ca353553760895b9dfdfaf7ba4e186c47739d184e4967e616707260206a003",
+   "sha": "27bb44066b483cb7fe496612502d1ab7ad6d69908bc3ee30cf48043096119398",
    "src": [
-    "files/02ca353553760895b9dfdfaf7ba4e186c47739d184e4967e616707260206a003.gz"
+    "files/27bb44066b483cb7fe496612502d1ab7ad6d69908bc3ee30cf48043096119398.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "cda7c4858be3ddcf94c0568c6eb3004a22b857c84ac7234c08e96b111f0c81a0",
+   "sha": "da242bcedca1f9eaa784fe76101177bf44a6eeeac7ed87bf8a76a1c19cd6af57",
    "src": [
-    "files/cda7c4858be3ddcf94c0568c6eb3004a22b857c84ac7234c08e96b111f0c81a0"
+    "files/da242bcedca1f9eaa784fe76101177bf44a6eeeac7ed87bf8a76a1c19cd6af57"
    ],
    "enc": "raw"
   },
@@ -60,9 +60,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "32a3689cc60529cd63876e03f8c4004e7f41a66249a5b6eb221eab5174308aa7",
+   "sha": "aa5d02b6f129c1b57f0e69884ffad365e651e1b06dde148e9256802f13f3f93a",
    "src": [
-    "files/32a3689cc60529cd63876e03f8c4004e7f41a66249a5b6eb221eab5174308aa7.gz"
+    "files/aa5d02b6f129c1b57f0e69884ffad365e651e1b06dde148e9256802f13f3f93a.gz"
    ],
    "enc": "gz"
   },
@@ -130,9 +130,9 @@
    "enc": "gz"
   },
   "assets/rig.json": {
-   "sha": "f01a3290779bd2d334c44a3341f10ab4b37dabf6f1a6a7e43c019c9c5ef58779",
+   "sha": "7428fff8fda716e1fe1ae0491126e9dcdeb04634a9278913dd0d64fb953592df",
    "src": [
-    "files/f01a3290779bd2d334c44a3341f10ab4b37dabf6f1a6a7e43c019c9c5ef58779.gz"
+    "files/7428fff8fda716e1fe1ae0491126e9dcdeb04634a9278913dd0d64fb953592df.gz"
    ],
    "enc": "gz"
   },
