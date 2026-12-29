@@ -1,7 +1,7 @@
 {
- "version": "0.7.0",
+ "version": "0.8.0",
  "shell": 1,
- "notes": "ASK 13: an instructor in the back seat who moves with the controls, and a more accurate shape: canopy edge, wing root, tail and skid. Plus side windows, vents, trim tab and real aviation lettering.",
+ "notes": "ASK 13 cockpit rebuilt from real flight videos, crew in shorts and vest, and new textures for the cockpits, trees, grass, soil and buildings",
  "files": {
   "index.html": {
    "sha": "9bd0704484bc100726c034e33f7867ff2065c4841ec739ed15cfe0e5eaf3728f",
@@ -11,32 +11,39 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "47deec71c490e4aaed041316ff7c3377f40b937f6d7cf9e24010c3d2c76dbab3",
+   "sha": "1c65f85f97380c2789c356ad5b93c190c8150fa317ad1f12b8a9e43579abac81",
    "src": [
-    "files/47deec71c490e4aaed041316ff7c3377f40b937f6d7cf9e24010c3d2c76dbab3"
+    "files/1c65f85f97380c2789c356ad5b93c190c8150fa317ad1f12b8a9e43579abac81"
    ],
    "enc": "raw"
   },
   "game.js": {
-   "sha": "5eff5a8e6608e8d6bfe543e83b0b8067bc130f306df7010cd4cd0dedbb85c2df",
+   "sha": "8ea65e3dbeeac9094759d76cae78efeb28802bbf81d2b80212240c012f2a1764",
    "src": [
-    "files/5eff5a8e6608e8d6bfe543e83b0b8067bc130f306df7010cd4cd0dedbb85c2df.gz"
+    "files/8ea65e3dbeeac9094759d76cae78efeb28802bbf81d2b80212240c012f2a1764.gz"
    ],
    "enc": "gz"
   },
   "assets/pilot.glb": {
-   "sha": "cf52dd44f154631e2b9ef60298e881de57d8e0f05cd5eec3c57384616b3f811a",
+   "sha": "cc3284c6779726d8686bc7c26ac6c04b7d286f0c7eb341c64c955d8800b4d6cd",
    "src": [
-    "files/cf52dd44f154631e2b9ef60298e881de57d8e0f05cd5eec3c57384616b3f811a.gz"
+    "files/cc3284c6779726d8686bc7c26ac6c04b7d286f0c7eb341c64c955d8800b4d6cd.gz"
    ],
    "enc": "gz"
   },
   "assets/map.glb": {
-   "sha": "572d5373c5ee63969dc2c3dda692120f79e4694a2f9d3a086708a6ac861a6e10",
+   "sha": "e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708",
    "src": [
-    "files/572d5373c5ee63969dc2c3dda692120f79e4694a2f9d3a086708a6ac861a6e10.gz"
+    "files/e35284d38b7d09ad81861aac7bb5c5e6ed7e6ca7276c1eb0d460357a58502708"
    ],
-   "enc": "gz"
+   "enc": "raw"
+  },
+  "assets/detail.jpg": {
+   "sha": "571390b3dd7edb81b74945ac74e413726c4b5b53720625ceb8d5cc9bf89e16d7",
+   "src": [
+    "files/571390b3dd7edb81b74945ac74e413726c4b5b53720625ceb8d5cc9bf89e16d7"
+   ],
+   "enc": "raw"
   },
   "assets/height.bin": {
    "sha": "7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68",
@@ -46,9 +53,9 @@
    "enc": "gz"
   },
   "assets/rig13.json": {
-   "sha": "494546d9a4f52bec4d0139d7630d88f80cce99a8d74d34e927cae53c9fe253fe",
+   "sha": "f89bd4a013a8a76e1f62905d92b6770a22e5f5cd6578b54a0cc764eba9e84fde",
    "src": [
-    "files/494546d9a4f52bec4d0139d7630d88f80cce99a8d74d34e927cae53c9fe253fe.gz"
+    "files/f89bd4a013a8a76e1f62905d92b6770a22e5f5cd6578b54a0cc764eba9e84fde.gz"
    ],
    "enc": "gz"
   },
@@ -60,16 +67,16 @@
    "enc": "gz"
   },
   "assets/glider.glb": {
-   "sha": "4b1977a3316eb1f4b15fd60852e05f91617705351a804fd029bc60afa57447bd",
+   "sha": "824a7e523b09eefd01eec1e7e73b1ee089dfd6d8ab5b38e7b661393853e79fcf",
    "src": [
-    "files/4b1977a3316eb1f4b15fd60852e05f91617705351a804fd029bc60afa57447bd.gz"
+    "files/824a7e523b09eefd01eec1e7e73b1ee089dfd6d8ab5b38e7b661393853e79fcf.gz"
    ],
    "enc": "gz"
   },
   "assets/glider13.glb": {
-   "sha": "65abe9638f4ae887f1a963cd0408ffed09594e0e9350a2cf6489361cfd73b3c2",
+   "sha": "993c0d5bf354c0a1d6c6a2e52b15014246082163a30d2576a2e4a0e5fc329177",
    "src": [
-    "files/65abe9638f4ae887f1a963cd0408ffed09594e0e9350a2cf6489361cfd73b3c2.gz"
+    "files/993c0d5bf354c0a1d6c6a2e52b15014246082163a30d2576a2e4a0e5fc329177.gz"
    ],
    "enc": "gz"
   },
