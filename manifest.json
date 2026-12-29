@@ -1,12 +1,12 @@
 {
- "version": "0.9.9",
+ "version": "0.9.10",
  "shell": 1,
- "notes": "More realistic ground: crop rows, straw, ploughed soil and tractor tracks in the fields, sharper roads with markings, village gardens, natural airfield grass and concrete slabs",
+ "notes": "New winch: a detailed yellow and blue two-drum winch with cab, console, roller heads and a beacon that flashes during the launch",
  "files": {
   "game.js": {
-   "sha": "5c47a27d91fee4b46423afec53993acb5ccda417c7ae82f16b651e7bade24c01",
+   "sha": "c22c3a4d40eb2ca02e8eb817d157777de27d7809a9629f8b5ebca1ac5c9c5b31",
    "src": [
-    "files/5c47a27d91fee4b46423afec53993acb5ccda417c7ae82f16b651e7bade24c01.gz"
+    "files/c22c3a4d40eb2ca02e8eb817d157777de27d7809a9629f8b5ebca1ac5c9c5b31.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "406b526990d0b7fb053d68c872749da42fd95b89850b4959cd6caa4dbf2c9bc9",
+   "sha": "f6a114c5d3435035ef485319e67a8832b11d5891ab8349c67ec81e2e89396996",
    "src": [
-    "files/406b526990d0b7fb053d68c872749da42fd95b89850b4959cd6caa4dbf2c9bc9"
+    "files/f6a114c5d3435035ef485319e67a8832b11d5891ab8349c67ec81e2e89396996"
    ],
    "enc": "raw"
   },
@@ -140,6 +140,13 @@
    "sha": "5906e9b0d51c67a7c7de7b79a27868b6a09ca40408e830646d67096c74dc5c60",
    "src": [
     "files/5906e9b0d51c67a7c7de7b79a27868b6a09ca40408e830646d67096c74dc5c60.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/winch.glb": {
+   "sha": "290a28d17e574e3be64ee525b42bf219e2d30ccc043175c25a856fcc594f7cc0",
+   "src": [
+    "files/290a28d17e574e3be64ee525b42bf219e2d30ccc043175c25a856fcc594f7cc0.gz"
    ],
    "enc": "gz"
   },
