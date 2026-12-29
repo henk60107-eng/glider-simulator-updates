@@ -1,12 +1,12 @@
 {
- "version": "0.9.2",
+ "version": "0.9.3",
  "shell": 1,
- "notes": "ASG 29: real Schempp-Hirth airbrakes with orange and white blades, swinging arms and an opening in the wing. The airbrake key now also works while a controller is connected",
+ "notes": "ASG 29: realistic paint with reflections of the fields, sealing tape, insects on the front edges, dust and mud, markings painted into the skin and used paint on the airbrakes",
  "files": {
   "game.js": {
-   "sha": "cfaf7d0bb3294f94ce288d8aa0deed4c46056221a87239d15de6a92d96e162ca",
+   "sha": "54fcbb53dd6422def98279bfb4fba270a3157a76332a6f708d5e0cd75f5b3b8b",
    "src": [
-    "files/cfaf7d0bb3294f94ce288d8aa0deed4c46056221a87239d15de6a92d96e162ca.gz"
+    "files/54fcbb53dd6422def98279bfb4fba270a3157a76332a6f708d5e0cd75f5b3b8b.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "8793ae30058c324511902893ada0868ac9ae36187f32e245da69e175ac286f5b",
+   "sha": "b7ac1d05ade029511b806be391f030ec0b03da22b98e8841d2fd051c4aecd8b8",
    "src": [
-    "files/8793ae30058c324511902893ada0868ac9ae36187f32e245da69e175ac286f5b"
+    "files/b7ac1d05ade029511b806be391f030ec0b03da22b98e8841d2fd051c4aecd8b8"
    ],
    "enc": "raw"
   },
@@ -39,9 +39,9 @@
    "enc": "raw"
   },
   "assets/glider.glb": {
-   "sha": "42a20dfb05809a7f89b373e31af0b85cabb7104b53daa58f5687eeca98626037",
+   "sha": "4b9b0b46909724aef1270efa04bd758256b4200d99ef350cd9104a7ab4cac0e3",
    "src": [
-    "files/42a20dfb05809a7f89b373e31af0b85cabb7104b53daa58f5687eeca98626037.gz"
+    "files/4b9b0b46909724aef1270efa04bd758256b4200d99ef350cd9104a7ab4cac0e3.gz"
    ],
    "enc": "gz"
   },
