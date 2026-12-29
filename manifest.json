@@ -1,12 +1,12 @@
 {
- "version": "0.9.28",
+ "version": "0.9.29",
  "shell": 1,
- "notes": "New main menu with a plane chooser in categories and photos of every aircraft, one settings screen with pages for graphics, sound, flight, mouse and controls, and a matching look for pause, results, replay and flight displays.",
+ "notes": "Robin DR400: outside corrected after photos of the real aircraft: body, fin, tailplane, engine cover, windscreen, nose wheel further forward, wheel covers, silencer, tow hook, aerial, tow mirror, landing lights, registration",
  "files": {
   "game.js": {
-   "sha": "7d684bca849012d09a71ca9e4194c730e5400cb1238080c0dda2e0ceea58d24e",
+   "sha": "02ca353553760895b9dfdfaf7ba4e186c47739d184e4967e616707260206a003",
    "src": [
-    "files/7d684bca849012d09a71ca9e4194c730e5400cb1238080c0dda2e0ceea58d24e.gz"
+    "files/02ca353553760895b9dfdfaf7ba4e186c47739d184e4967e616707260206a003.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "e749935a6fb3d7ecf142de08e5b1f2890237b1df205658201c85b1db1849c61a",
+   "sha": "cda7c4858be3ddcf94c0568c6eb3004a22b857c84ac7234c08e96b111f0c81a0",
    "src": [
-    "files/e749935a6fb3d7ecf142de08e5b1f2890237b1df205658201c85b1db1849c61a"
+    "files/cda7c4858be3ddcf94c0568c6eb3004a22b857c84ac7234c08e96b111f0c81a0"
    ],
    "enc": "raw"
   },
@@ -158,16 +158,16 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "006ef0e8787e61a6e47930203b95e8e4c8e0664e088b349c4beead0fffa8d224",
+   "sha": "80a52dc72a5d4829ee70e680d073ecb94dc38f337d72b4c6eeb0b76e018a6156",
    "src": [
-    "files/006ef0e8787e61a6e47930203b95e8e4c8e0664e088b349c4beead0fffa8d224.gz"
+    "files/80a52dc72a5d4829ee70e680d073ecb94dc38f337d72b4c6eeb0b76e018a6156.gz"
    ],
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "cc362fbde402f950ff52c9759ec51f0039eed459f97cd6d566640351520e2473",
+   "sha": "9af4fcb01a3a9552705582a3012217d9bde3c89caa8674e8581d24810e300e0c",
    "src": [
-    "files/cc362fbde402f950ff52c9759ec51f0039eed459f97cd6d566640351520e2473.gz"
+    "files/9af4fcb01a3a9552705582a3012217d9bde3c89caa8674e8581d24810e300e0c.gz"
    ],
    "enc": "gz"
   },
