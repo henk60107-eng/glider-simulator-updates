@@ -1,26 +1,26 @@
 {
- "version": "0.9.14",
+ "version": "0.9.15",
  "shell": 1,
- "notes": "The yaw string is now easy to see and moves with the air: red wool that shows side slip",
+ "notes": "New: the Robin DR400 tow plane. Get towed up behind it, fly it yourself, or tow a glider",
  "files": {
   "game.js": {
-   "sha": "7afeb5900b9a747ea4f11c19ab30f089ec78c785152b872f9415871d04b32ce6",
+   "sha": "86da1a686ad39b1bdbfc0730825f508921ab9b1b1fd4524a99349a86d7ff0adc",
    "src": [
-    "files/7afeb5900b9a747ea4f11c19ab30f089ec78c785152b872f9415871d04b32ce6.gz"
+    "files/86da1a686ad39b1bdbfc0730825f508921ab9b1b1fd4524a99349a86d7ff0adc.gz"
    ],
    "enc": "gz"
   },
   "index.html": {
-   "sha": "dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea",
+   "sha": "e17c4a504ea30206f4eaee0307190c37d57a4d3e49bff65b28df313266021370",
    "src": [
-    "files/dc19d0f6da4c8afc7d8f32954cc3953b81d4e0716fcd3f62e5768ebaa3bd4eea.gz"
+    "files/e17c4a504ea30206f4eaee0307190c37d57a4d3e49bff65b28df313266021370.gz"
    ],
    "enc": "gz"
   },
   "version.json": {
-   "sha": "cd88c9ce835e8d4ce9f0af78b6500a652f5376512a946694dc3b6942bdac54e2",
+   "sha": "0bad6a3bd5d767a5e2dab8b0919d09fbe543173eb3a622793a917d706174ba32",
    "src": [
-    "files/cd88c9ce835e8d4ce9f0af78b6500a652f5376512a946694dc3b6942bdac54e2"
+    "files/0bad6a3bd5d767a5e2dab8b0919d09fbe543173eb3a622793a917d706174ba32"
    ],
    "enc": "raw"
   },
@@ -126,6 +126,20 @@
    "sha": "c3633cb591a6c866615416952acf3e17df5a28be2ef06358f7635457084eb421",
    "src": [
     "files/c3633cb591a6c866615416952acf3e17df5a28be2ef06358f7635457084eb421.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/robin.glb": {
+   "sha": "5cf8893b854a63569de3e8faf3bb453408525239f87325be8a81d335a94a126c",
+   "src": [
+    "files/5cf8893b854a63569de3e8faf3bb453408525239f87325be8a81d335a94a126c.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/robin.json": {
+   "sha": "f08a0d27e3f7f547a0a3c528be7794f4cf9fac96f5ed5160953cc3f1a1e2f7bb",
+   "src": [
+    "files/f08a0d27e3f7f547a0a3c528be7794f4cf9fac96f5ed5160953cc3f1a1e2f7bb.gz"
    ],
    "enc": "gz"
   },
