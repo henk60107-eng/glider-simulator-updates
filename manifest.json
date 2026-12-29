@@ -1,7 +1,7 @@
 {
- "version": "0.9.18",
+ "version": "0.9.19",
  "shell": 1,
- "notes": "Own axes: give any lever, wheel or pedal a job of your own. Controls menu fixed. Robin with real paint, fabric, dirt and wear and a detailed cabin floor. More natural light and colours",
+ "notes": "Robin: wing joined neatly to the body, clean nose and stripes, landing lights, better wheel covers, step and canopy",
  "files": {
   "game.js": {
    "sha": "71392dfa637656cfae962abfcc25dcd3b55b629e804966b31d7c0cedd37f1e78",
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "edada1d2e5c6417d6833f19358b8ce2da39983a9210c06fd95b227cfd05f972d",
+   "sha": "a91af51a933a3047b9b4b356df167f5db08396bb1ba1226ad2f1d9ff86a6b64e",
    "src": [
-    "files/edada1d2e5c6417d6833f19358b8ce2da39983a9210c06fd95b227cfd05f972d"
+    "files/a91af51a933a3047b9b4b356df167f5db08396bb1ba1226ad2f1d9ff86a6b64e"
    ],
    "enc": "raw"
   },
@@ -144,16 +144,16 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "3accb7ad6d216534b565fa4befb817093274cc587f6767424ee60fa601739abc",
+   "sha": "93cab2a9a914e175564b85d66635ba3edbb078037dbf7a55bf3b65bb7dca656b",
    "src": [
-    "files/3accb7ad6d216534b565fa4befb817093274cc587f6767424ee60fa601739abc.gz"
+    "files/93cab2a9a914e175564b85d66635ba3edbb078037dbf7a55bf3b65bb7dca656b.gz"
    ],
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "09e67873584fc365bba76396b02d123abb842d86917140b16178a763f2b9dd87",
+   "sha": "c1fcabd463af503dfed00373985b8e9c3f5ad6754a2077bcded1f2a9de8682b7",
    "src": [
-    "files/09e67873584fc365bba76396b02d123abb842d86917140b16178a763f2b9dd87.gz"
+    "files/c1fcabd463af503dfed00373985b8e9c3f5ad6754a2077bcded1f2a9de8682b7.gz"
    ],
    "enc": "gz"
   },
