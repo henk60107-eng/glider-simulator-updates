@@ -1,12 +1,12 @@
 {
- "version": "0.9.25",
+ "version": "0.9.26",
  "shell": 1,
- "notes": "Robin: real shock struts with gas and oil that you can see working, softer landings, the nose dips and rises, and the nose wheel locks straight in the air",
+ "notes": "Real 4K photo textures for land, roads, houses, trees, all aircraft, cockpits and crew. Smooth, sharper clouds without grain or stripes",
  "files": {
   "game.js": {
-   "sha": "8d2ba896123115d3930b0642203b7fba79ee1c977220187f2bf2b2e1c79864ca",
+   "sha": "ed0d517da8da2bc52d2e65e9290ddf2526ac997951751eb9b45197b7f4d0ef5e",
    "src": [
-    "files/8d2ba896123115d3930b0642203b7fba79ee1c977220187f2bf2b2e1c79864ca.gz"
+    "files/ed0d517da8da2bc52d2e65e9290ddf2526ac997951751eb9b45197b7f4d0ef5e.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "c32256151f53f4277de345cd902088718a6661989c6ec26841d2e0504f0201ad",
+   "sha": "36bf08aec047bba2254966bf69fadb8b5ecaae67d18707d9dd7cd1474d48c390",
    "src": [
-    "files/c32256151f53f4277de345cd902088718a6661989c6ec26841d2e0504f0201ad"
+    "files/36bf08aec047bba2254966bf69fadb8b5ecaae67d18707d9dd7cd1474d48c390"
    ],
    "enc": "raw"
   },
@@ -98,6 +98,13 @@
    "sha": "7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68",
    "src": [
     "files/7a7571347585ed35869d54848571488b654dd196d87d8a14445cf9eb3207ab68.gz"
+   ],
+   "enc": "gz"
+  },
+  "assets/layers.png": {
+   "sha": "d97071bf92d8da5762b8ddfad0f9bccbc4b9a4f134320453efca6aa382781b3b",
+   "src": [
+    "files/d97071bf92d8da5762b8ddfad0f9bccbc4b9a4f134320453efca6aa382781b3b.gz"
    ],
    "enc": "gz"
   },
@@ -191,6 +198,202 @@
     "files/21738782964094bdf3766ec4c32a5a05e83ad27af9e8f3a8bf1b9777b341abe3.gz"
    ],
    "enc": "gz"
+  },
+  "assets/real/c0.webp": {
+   "sha": "053914f9bc93b3f928b2318d95a7d39f5af1be0e1adb41df5c6fef2598aba876",
+   "src": [
+    "files/053914f9bc93b3f928b2318d95a7d39f5af1be0e1adb41df5c6fef2598aba876"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c1.webp": {
+   "sha": "e99185296563aac62410ca36ed1c9b3dcae7ca5b1c5c0d05a86d8d8eec8b53e8",
+   "src": [
+    "files/e99185296563aac62410ca36ed1c9b3dcae7ca5b1c5c0d05a86d8d8eec8b53e8"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c10.webp": {
+   "sha": "21165f2268cd792fd30b844c0bc8fa25f76adf9f2b3b6681709cea4796c4df20",
+   "src": [
+    "files/21165f2268cd792fd30b844c0bc8fa25f76adf9f2b3b6681709cea4796c4df20"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c11.webp": {
+   "sha": "be88b4b091e4c3871ef318537afe8fd2aa8cf022fc569fd15df618a291c3129d",
+   "src": [
+    "files/be88b4b091e4c3871ef318537afe8fd2aa8cf022fc569fd15df618a291c3129d"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c12.webp": {
+   "sha": "aee568b40c1b5011c96d3c8f80cfce0f42b0677ee7977fd02ec219971f745f68",
+   "src": [
+    "files/aee568b40c1b5011c96d3c8f80cfce0f42b0677ee7977fd02ec219971f745f68"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c13.webp": {
+   "sha": "5ed78cc02b6a95380e87c500821d021f1127d395f93623ecd48822fa0d79819b",
+   "src": [
+    "files/5ed78cc02b6a95380e87c500821d021f1127d395f93623ecd48822fa0d79819b"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c14.webp": {
+   "sha": "530bff030f130c7a02ac45f9446f4f408cfa6339b6e8540bb0d5ece8ceb12053",
+   "src": [
+    "files/530bff030f130c7a02ac45f9446f4f408cfa6339b6e8540bb0d5ece8ceb12053"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c15.webp": {
+   "sha": "1ef19d252cafb3904a049f5bed6de351407fb79c3c46c80c001ba4cbf42e4d23",
+   "src": [
+    "files/1ef19d252cafb3904a049f5bed6de351407fb79c3c46c80c001ba4cbf42e4d23"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c16.webp": {
+   "sha": "5769fcc4f66932a6be5c90bb94733e648dd684290934f158637e36f98aca0be1",
+   "src": [
+    "files/5769fcc4f66932a6be5c90bb94733e648dd684290934f158637e36f98aca0be1"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c17.webp": {
+   "sha": "de4f0698b5de80d8e575c88cb93571a87d6b9240a96fe40cda185e48de7b6fed",
+   "src": [
+    "files/de4f0698b5de80d8e575c88cb93571a87d6b9240a96fe40cda185e48de7b6fed"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c18.webp": {
+   "sha": "45765a004f3012264754dc5b4fc75819654d07149958ad96ebf12f57ecc4f118",
+   "src": [
+    "files/45765a004f3012264754dc5b4fc75819654d07149958ad96ebf12f57ecc4f118"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c19.webp": {
+   "sha": "aaeaaa488548db450dce92deb912a4472dff4a536060a597d92dbcf3c36a5798",
+   "src": [
+    "files/aaeaaa488548db450dce92deb912a4472dff4a536060a597d92dbcf3c36a5798"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c2.webp": {
+   "sha": "5816fcd5227f5ed35814a7a701cdccefa03b7e8c94eb122a50e57439cf5150be",
+   "src": [
+    "files/5816fcd5227f5ed35814a7a701cdccefa03b7e8c94eb122a50e57439cf5150be"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c20.webp": {
+   "sha": "09e77f1f14aa94a6ff1e2bc625644950d2cd22ffe873b15e8c31837175a96b43",
+   "src": [
+    "files/09e77f1f14aa94a6ff1e2bc625644950d2cd22ffe873b15e8c31837175a96b43"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c3.webp": {
+   "sha": "ce1b0dc25bbda15fb56f2c1468031a4252f5d020fd8d2338db75be405c8ff92e",
+   "src": [
+    "files/ce1b0dc25bbda15fb56f2c1468031a4252f5d020fd8d2338db75be405c8ff92e"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c4.webp": {
+   "sha": "873342fdd2ac9fa83e54ebbeec0a335465c5753013f184c16119d65a814c36e3",
+   "src": [
+    "files/873342fdd2ac9fa83e54ebbeec0a335465c5753013f184c16119d65a814c36e3"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c5.webp": {
+   "sha": "ee8dfad16203ae8309f97d0447972ec7a500d9a468f79bec403c04570bfaefc2",
+   "src": [
+    "files/ee8dfad16203ae8309f97d0447972ec7a500d9a468f79bec403c04570bfaefc2"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c6.webp": {
+   "sha": "84011ad4111b783fe217519f8249a1b8a573441a53d7da6109189d00cd7a5014",
+   "src": [
+    "files/84011ad4111b783fe217519f8249a1b8a573441a53d7da6109189d00cd7a5014"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c7.webp": {
+   "sha": "a064482cb0ac9249f53c9d262e41205f26bed2bd372dcfb45a27fb90489a165d",
+   "src": [
+    "files/a064482cb0ac9249f53c9d262e41205f26bed2bd372dcfb45a27fb90489a165d"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c8.webp": {
+   "sha": "ae32153fe259f8a53851bcf7edc71b1c7a69256277750fdaaef63f0ebc97b58b",
+   "src": [
+    "files/ae32153fe259f8a53851bcf7edc71b1c7a69256277750fdaaef63f0ebc97b58b"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/c9.webp": {
+   "sha": "49e6c6bc47e48f7c4cd4cb46c4a5c7b29b168274b3b7f9f45cfedd3e8be45283",
+   "src": [
+    "files/49e6c6bc47e48f7c4cd4cb46c4a5c7b29b168274b3b7f9f45cfedd3e8be45283"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h0.webp": {
+   "sha": "95e11669176d43e055fbffaff821784f52ce99c99a5089f91f0a371c5ce375b7",
+   "src": [
+    "files/95e11669176d43e055fbffaff821784f52ce99c99a5089f91f0a371c5ce375b7"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h1.webp": {
+   "sha": "9bd20879c8b93145074891acc70b6a59a8217fe205db6e5498e167bc505c55cb",
+   "src": [
+    "files/9bd20879c8b93145074891acc70b6a59a8217fe205db6e5498e167bc505c55cb"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h2.webp": {
+   "sha": "6566b40c0bdd3a05ce60fde16857800aeacc95e6716044e939710152e9b409d8",
+   "src": [
+    "files/6566b40c0bdd3a05ce60fde16857800aeacc95e6716044e939710152e9b409d8"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h3.webp": {
+   "sha": "e981758af0cd5f6891d52c6c194ed60f7af3f95eecc1c1a59ac275da25ee0f73",
+   "src": [
+    "files/e981758af0cd5f6891d52c6c194ed60f7af3f95eecc1c1a59ac275da25ee0f73"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h4.webp": {
+   "sha": "bd35ab8b7d569b2e00a6eff1ae5e8d1393e615f15657a2b86c8194babd92e976",
+   "src": [
+    "files/bd35ab8b7d569b2e00a6eff1ae5e8d1393e615f15657a2b86c8194babd92e976"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h5.webp": {
+   "sha": "ffb9ed70e70ecd76688fe13374fc3194ab4a226373b21dedcd5bca1d221bc6d4",
+   "src": [
+    "files/ffb9ed70e70ecd76688fe13374fc3194ab4a226373b21dedcd5bca1d221bc6d4"
+   ],
+   "enc": "raw"
+  },
+  "assets/real/h6.webp": {
+   "sha": "5a406854a288e541402ea49b82fcc988579115a178558f86eae0a3af6a1672bd",
+   "src": [
+    "files/5a406854a288e541402ea49b82fcc988579115a178558f86eae0a3af6a1672bd"
+   ],
+   "enc": "raw"
   }
  }
 }
