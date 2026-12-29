@@ -1,12 +1,12 @@
 {
- "version": "0.9.15",
+ "version": "0.9.16",
  "shell": 1,
- "notes": "New: the Robin DR400 tow plane. Get towed up behind it, fly it yourself, or tow a glider",
+ "notes": "Robin DR400: a much more detailed cockpit with living gauges and lamps, and it now flies and feels like a real motor plane",
  "files": {
   "game.js": {
-   "sha": "86da1a686ad39b1bdbfc0730825f508921ab9b1b1fd4524a99349a86d7ff0adc",
+   "sha": "64e78a94ac9da1bfdecc9fc4f819f912e9586a5a5d72bdab876a6cf792364a59",
    "src": [
-    "files/86da1a686ad39b1bdbfc0730825f508921ab9b1b1fd4524a99349a86d7ff0adc.gz"
+    "files/64e78a94ac9da1bfdecc9fc4f819f912e9586a5a5d72bdab876a6cf792364a59.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "0bad6a3bd5d767a5e2dab8b0919d09fbe543173eb3a622793a917d706174ba32",
+   "sha": "d541325f3e06d06be2e7216410590a23c31b50b53b274a50361e7d24c50024cc",
    "src": [
-    "files/0bad6a3bd5d767a5e2dab8b0919d09fbe543173eb3a622793a917d706174ba32"
+    "files/d541325f3e06d06be2e7216410590a23c31b50b53b274a50361e7d24c50024cc"
    ],
    "enc": "raw"
   },
@@ -130,16 +130,16 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "5cf8893b854a63569de3e8faf3bb453408525239f87325be8a81d335a94a126c",
+   "sha": "705edeb2f511b2d8515894436848c30b037a286f8981850102de08842a6381cc",
    "src": [
-    "files/5cf8893b854a63569de3e8faf3bb453408525239f87325be8a81d335a94a126c.gz"
+    "files/705edeb2f511b2d8515894436848c30b037a286f8981850102de08842a6381cc.gz"
    ],
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "f08a0d27e3f7f547a0a3c528be7794f4cf9fac96f5ed5160953cc3f1a1e2f7bb",
+   "sha": "8bccfb756c411443723b6b5c4ab91f4397ca2df462a47b6ffb650ade55a076d3",
    "src": [
-    "files/f08a0d27e3f7f547a0a3c528be7794f4cf9fac96f5ed5160953cc3f1a1e2f7bb.gz"
+    "files/8bccfb756c411443723b6b5c4ab91f4397ca2df462a47b6ffb650ade55a076d3.gz"
    ],
    "enc": "gz"
   },
