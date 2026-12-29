@@ -1,5 +1,5 @@
 {
- "version": "0.9.0",
+ "version": "0.9.1",
  "shell": 1,
  "notes": "ASK 13 cockpit rebuilt to match the photos and videos: choose the light or the dark cockpit in the menu",
  "files": {
@@ -11,9 +11,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "d975817b27fe2aa3aa6275bb7059e4b45298ef98fb34a60112845b42726966cc",
+   "sha": "8f1079ca1dfed77b013f1e878104aa3a25aeb49a5af39724b8e3eb17bab5bb93",
    "src": [
-    "files/d975817b27fe2aa3aa6275bb7059e4b45298ef98fb34a60112845b42726966cc"
+    "files/8f1079ca1dfed77b013f1e878104aa3a25aeb49a5af39724b8e3eb17bab5bb93"
    ],
    "enc": "raw"
   },
@@ -74,9 +74,9 @@
    "enc": "gz"
   },
   "assets/glider13.glb": {
-   "sha": "bcadde347cce0b26d439771cb54c64178768ad6587935c02b577b448e0eb7ac9",
+   "sha": "423c12fc435b5a869c5c6903dbbd9dc9862986f9cd75e1b5f416ca7e00609b1b",
    "src": [
-    "files/bcadde347cce0b26d439771cb54c64178768ad6587935c02b577b448e0eb7ac9.gz"
+    "files/423c12fc435b5a869c5c6903dbbd9dc9862986f9cd75e1b5f416ca7e00609b1b.gz"
    ],
    "enc": "gz"
   },
