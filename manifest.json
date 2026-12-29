@@ -1,12 +1,12 @@
 {
- "version": "0.9.20",
+ "version": "0.9.21",
  "shell": 1,
- "notes": "Rudder left and Rudder right can each have their own axis, for separate pedals",
+ "notes": "Robin: cockpit opening like the real aircraft, with sliding hood, fixed smoked rear window, blue collar and white roof strip. New exhaust pipes and wheel covers",
  "files": {
   "game.js": {
-   "sha": "6da7a330ec153861e37b82694d058103a3e5144683e6cc15a880b8c17c166bac",
+   "sha": "032a57ddb04ef7695294ba34ffeca07e47c29233f04bedf913ded9bb0b79ffae",
    "src": [
-    "files/6da7a330ec153861e37b82694d058103a3e5144683e6cc15a880b8c17c166bac.gz"
+    "files/032a57ddb04ef7695294ba34ffeca07e47c29233f04bedf913ded9bb0b79ffae.gz"
    ],
    "enc": "gz"
   },
@@ -18,9 +18,9 @@
    "enc": "gz"
   },
   "version.json": {
-   "sha": "5a80ff50b28b3728531839c338fc740d7a545ae0e1aaa7fbafba7ae0e966effe",
+   "sha": "0b63597b25d0c734a956ed504b55204bf095afe3eaa474c226958569310ca1fd",
    "src": [
-    "files/5a80ff50b28b3728531839c338fc740d7a545ae0e1aaa7fbafba7ae0e966effe"
+    "files/0b63597b25d0c734a956ed504b55204bf095afe3eaa474c226958569310ca1fd"
    ],
    "enc": "raw"
   },
@@ -144,16 +144,16 @@
    "enc": "gz"
   },
   "assets/robin.glb": {
-   "sha": "93cab2a9a914e175564b85d66635ba3edbb078037dbf7a55bf3b65bb7dca656b",
+   "sha": "09c4fa2712ae1334935b8210856c6f187580ec69677539717abe8bce559d4768",
    "src": [
-    "files/93cab2a9a914e175564b85d66635ba3edbb078037dbf7a55bf3b65bb7dca656b.gz"
+    "files/09c4fa2712ae1334935b8210856c6f187580ec69677539717abe8bce559d4768.gz"
    ],
    "enc": "gz"
   },
   "assets/robin.json": {
-   "sha": "c1fcabd463af503dfed00373985b8e9c3f5ad6754a2077bcded1f2a9de8682b7",
+   "sha": "9a91065b6bfe86d78c000be1cb47888f1e954c6e8ddd2a7f92126a40855aa07b",
    "src": [
-    "files/c1fcabd463af503dfed00373985b8e9c3f5ad6754a2077bcded1f2a9de8682b7.gz"
+    "files/9a91065b6bfe86d78c000be1cb47888f1e954c6e8ddd2a7f92126a40855aa07b.gz"
    ],
    "enc": "gz"
   },
